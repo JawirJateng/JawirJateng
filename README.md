@@ -1,9 +1,49 @@
-# 💫 About Me:
-I am a Full Stack Developer with skills in building modern and responsive web applications. I have experience in developing user-friendly interfaces, creating efficient backend systems, managing databases, and integrating APIs. I enjoy solving problems through technology and creating scalable solutions using various programming languages and frameworks.<br>
+<div align="center">
 
+<!-- Animated typing header -->
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=YUDHISTIRA." alt="typing header" width="600"></a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/wirayudhistira18) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:wirayudhistira18@gmail.com) 
+<sub>_The monitor scrolls my latest commits; the shelf holds a book for each language I write._</sub>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-%230167ff.svg?style=for-the-badge&logo=digitalOcean&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/JawirJateng)
+[![Website](https://img.shields.io/badge/Website-0969DA?style=flat&logo=googlechrome&logoColor=white)](#)
+
+</div>
+
+---
+
+# `> about`
+
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=JawirJateng&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=1f6feb&count_private=true" height="165" alt="stats">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JawirJateng&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" height="165" alt="langs">
+</div>
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=JawirJateng&hide_border=true&background=0d1117&stroke=58a6ff&locale=id" alt="streak" width="55%">
+</div>
+
+<!-- ══════════════════ PROJECTS (auto-update: repo baru di-push muncul di sini) ══════════════════ -->
+# `> projects`
+
+<!-- PROJECTS:START -->
+| 🟧 **[Wallpaper-Pixel](https://github.com/JawirJateng/Wallpaper-Pixel)** | 🟦 **[Orbita](https://github.com/JawirJateng/Orbita)** |
+|---|---|
+| ⭐ 1 · <img src="https://img.shields.io/badge/HTML-E34F26" height="14"> | ⭐ 1 · <img src="https://img.shields.io/badge/Python-3776AB" height="14"> |
+| 🟨 **[Nusantara-Disaster](https://github.com/JawirJateng/Nusantara-Disaster)** | 🟦 **[Weather-Dashboard](https://github.com/JawirJateng/Weather-Dashboard)** |
+| ⭐ 1 · <img src="https://img.shields.io/badge/JavaScript-F7DF1E" height="14"> | ⭐ 0 · <img src="https://img.shields.io/badge/TypeScript-3178C6" height="14"> |
+<!-- PROJECTS:END -->
+
+<!-- ══════════════════ ACTIVITY ══════════════════ -->
+# `> activity`
+
+<div align="center">
+<img src="https://raw.githubusercontent.com/JawirJateng/JawirJateng/output/github-contribution-grid-snake-dark.svg" alt="snake animation" width="100%">
+<img src="https://raw.githubusercontent.com/JawirJateng/JawirJateng/main/metrics.svg" alt="github metrics — isocalendar & activity" width="100%">
+</div>
+
+<div align="center">
+
+<sub>_Pixel Studio · made with GitHub_</sub>
+
+</div>
