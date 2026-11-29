@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="pixel workspace — commit log plays on the monitor" width="800">
+<img src="assets/header.png" alt="pixel workspace — latest commits on the monitor" width="800">
 
 </div>
 
