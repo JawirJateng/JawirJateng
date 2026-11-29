@@ -27,11 +27,9 @@
 # `> projects`
 
 <!-- PROJECTS:START -->
-| 🟧 **[Wallpaper-Pixel](https://github.com/JawirJateng/Wallpaper-Pixel)** | 🟦 **[Orbita](https://github.com/JawirJateng/Orbita)** |
+| 🟧 **[JawirJateng](https://github.com/JawirJateng/JawirJateng)**<br>⭐ 0 · <img src="https://img.shields.io/badge/Code-8B949E" height="14"> | 🟧 **[Wallpaper-Pixel](https://github.com/JawirJateng/Wallpaper-Pixel)**<br>⭐ 1 · <img src="https://img.shields.io/badge/HTML-E34F26" height="14"> |
 |---|---|
-| ⭐ 1 · <img src="https://img.shields.io/badge/HTML-E34F26" height="14"> | ⭐ 1 · <img src="https://img.shields.io/badge/Python-3776AB" height="14"> |
-| 🟨 **[Nusantara-Disaster](https://github.com/JawirJateng/Nusantara-Disaster)** | 🟦 **[Weather-Dashboard](https://github.com/JawirJateng/Weather-Dashboard)** |
-| ⭐ 1 · <img src="https://img.shields.io/badge/JavaScript-F7DF1E" height="14"> | ⭐ 0 · <img src="https://img.shields.io/badge/TypeScript-3178C6" height="14"> |
+| 🟧 **[Orbita](https://github.com/JawirJateng/Orbita)**<br>⭐ 1 · <img src="https://img.shields.io/badge/Python-3776AB" height="14"> | 🟧 **[Nusantara-Disaster](https://github.com/JawirJateng/Nusantara-Disaster)**<br>⭐ 1 · <img src="https://img.shields.io/badge/JavaScript-F7DF1E" height="14"> |
 <!-- PROJECTS:END -->
 
 <!-- ══════════════════ ACTIVITY ══════════════════ -->
