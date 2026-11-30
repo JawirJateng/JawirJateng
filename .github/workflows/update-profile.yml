@@ -2,11 +2,11 @@
 
 on:
   schedule:
-    # Every 5 minutes: the shortest interval GitHub Actions allows. Repo
-    # description, star count and language edits send no event that can trigger
-    # Actions, so polling is the only way to catch them. GitHub may start a
-    # scheduled run late under load.
-    - cron: "*/5 * * * *"
+    # Every 5 minutes, the shortest interval GitHub Actions allows, offset to :03
+    # so the run never lands on the top of the hour where scheduled runs are
+    # delayed or dropped under load. Repo description, star and language edits
+    # send no event that can trigger Actions, so polling is the only way.
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   workflow_dispatch:
   # Sent by project repositories through docs/notify-profile.yml, so a push in a
   # project shows up on the header monitor within minutes.
