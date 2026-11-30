@@ -15,6 +15,7 @@ CALENDAR_QUERY = """
 query($login: String!) {
   user(login: $login) {
     contributionsCollection {
+      totalCommitContributions
       contributionCalendar {
         totalContributions
         weeks { contributionDays { date contributionCount } }
