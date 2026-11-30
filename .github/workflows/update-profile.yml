@@ -2,8 +2,9 @@
 
 on:
   schedule:
-    # Daily at 21:10 UTC (04:10 Asia/Jakarta).
-    - cron: "10 21 * * *"
+    # Every 30 minutes. Repository description/metadata edits send no push event
+    # and no dispatch, so this schedule is what catches them.
+    - cron: "*/30 * * * *"
   workflow_dispatch:
   # Sent by project repositories through docs/notify-profile.yml, so a push in a
   # project shows up on the header monitor within minutes.

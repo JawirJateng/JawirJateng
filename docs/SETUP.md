@@ -27,7 +27,7 @@ the commit search API, and the README comment records which source was used.
 
 `.github/workflows/update-profile.yml`
 
-- daily at `21:10 UTC` (04:10 Asia/Jakarta)
+- every 30 minutes (GitHub may delay scheduled runs under load)
 - `workflow_dispatch` for a manual run
 - `repository_dispatch` type `profile-update`, sent by the project repositories,
   so a push in a project refreshes the header monitor within minutes
