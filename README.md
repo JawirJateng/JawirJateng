@@ -33,5 +33,5 @@
 
 <!-- Source: GitHub REST + GraphQL APIs. Contribution calendar: 26 weeks
      ending 2026-11-30; day keys are the dates GitHub reports for the account
-     timezone (Asia/Jakarta). Calendar source: public contribution page (public contributions only). COMMITS: search/commits, last 12 months (default branches only).
+     timezone (Asia/Jakarta). Calendar source: graphql: contributionsCollection.contributionCalendar. COMMITS: search/commits, last 12 months (default branches only).
      Values refresh daily via GitHub Actions. -->
