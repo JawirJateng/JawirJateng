@@ -1,4 +1,4 @@
-name: Update profile
+﻿name: Update profile
 
 on:
   schedule:
@@ -10,7 +10,7 @@ on:
     paths:
       - "src/**"
       - "assets/**"
-      - "profile.json"
+      - "config.json"
       - "requirements.txt"
       - "tools/**"
       - ".github/workflows/update-profile.yml"

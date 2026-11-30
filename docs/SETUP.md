@@ -1,4 +1,4 @@
-# Profile README generator
+﻿# Profile README generator
 
 The page is generated, never hand-edited. `src/build.py` fetches live GitHub
 data, renders five section PNGs plus four project cards, and rewrites
@@ -29,7 +29,7 @@ the commit search API, and the README comment records which source was used.
 
 - daily at `21:10 UTC` (04:10 Asia/Jakarta)
 - `workflow_dispatch` for a manual run
-- rebuilds on push to `src/`, `assets/`, `profile.json`, `tools/`, the workflow
+- rebuilds on push to `src/`, `assets/`, `config.json`, `tools/`, the workflow
 - build job is read-only; a second job commits and pushes only when
   `README.md` or `generated/` actually changed
 - `concurrency: update-profile` with `cancel-in-progress`
@@ -63,7 +63,7 @@ there.
 
 ## Configuration
 
-`profile.json`
+`config.json`
 
 | key | meaning |
 | --- | --- |
@@ -83,13 +83,13 @@ there.
 | --- | --- | --- |
 | About counts | `GET /users/{login}` and repo star sum (forks excluded) | |
 | COMMITS | GraphQL `totalCommitContributions` with a token, else `GET /search/commits` filtered to the same window | commits authored in the last 12 months, default branches only |
-| PULL REQUESTS | `GET /search/issues?q=author:…+type:pr` | all pull requests authored by the account |
+| PULL REQUESTS | `GET /search/issues?q=author:â€¦+type:pr` | all pull requests authored by the account |
 | STARS | sum of `stargazers_count` over non-fork public repos | current total |
 | BEST STREAK | longest consecutive run of days with contributions | within the 12-month contribution calendar |
 | Activity grid | GraphQL contribution calendar, else `github.com/users/{login}/contributions` | the public page covers public contributions only; the README comment records which source ran |
 | THIS YEAR | `totalContributions` for the trailing year, as GitHub reports it | day keys follow the account timezone in `activity.timezone` |
 
-Missing values render `—`; no placeholder number is ever invented.
+Missing values render `â€”`; no placeholder number is ever invented.
 
 ## Visual QA and known deviations
 
@@ -125,15 +125,15 @@ Documented limitations, none of them silent redesigns:
 
 ## Troubleshooting
 
-- `graphql unusable: …` — no token or the token lacks `read:user`; the build
+- `graphql unusable: â€¦` â€” no token or the token lacks `read:user`; the build
   falls back to REST and the public contribution page and says so in README.
-- `warning: featured repository 'X' is missing or private; skipped` — fix the
-  name in `profile.json`; the card slot stays empty instead of faking a repo.
-- `warning: no icon mapping for language 'X'` — add the language to
+- `warning: featured repository 'X' is missing or private; skipped` â€” fix the
+  name in `config.json`; the card slot stays empty instead of faking a repo.
+- `warning: no icon mapping for language 'X'` â€” add the language to
   `LANG_ICONS` in `src/sections.py` and fetch the icon with
   `python tools/fetch_icons.py`.
-- Text overflowing a card — shorten `about.tagline`, not the layout: geometry
+- Text overflowing a card â€” shorten `about.tagline`, not the layout: geometry
   in `src/layout.py` is measured from the references.
-- `generated/preview.png` looks right but GitHub shows old art — the images are
+- `generated/preview.png` looks right but GitHub shows old art â€” the images are
   committed, so a stale commit means the workflow's change detection failed;
   run `workflow_dispatch` and read the job summary.
