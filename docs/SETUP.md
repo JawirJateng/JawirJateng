@@ -1,0 +1,132 @@
+# Profile README generator
+
+The page is generated, never hand-edited. `src/build.py` fetches live GitHub
+data, renders five section PNGs plus four project cards, and rewrites
+`README.md`.
+
+## Run locally
+
+```powershell
+pip install -r requirements.txt
+python src/build.py                      # live GitHub data, no token
+$env:GITHUB_TOKEN = "ghp_..."            # optional: GraphQL calendar + commit totals
+python src/build.py
+python src/build.py tests/fixtures/snapshot.json   # offline, from the fixture
+python tests/check.py                    # self-check
+python tools/snapshot.py                 # refresh the fixture
+```
+
+Outputs land in `generated/`; `generated/preview.png` is the full 880x1564 page.
+
+## Automation
+
+`.github/workflows/update-profile.yml`
+
+- daily at `21:10 UTC` (04:10 Asia/Jakarta)
+- `workflow_dispatch` for a manual run
+- rebuilds on push to `src/`, `assets/`, `profile.json`, `tools/`, the workflow
+- build job is read-only; a second job commits and pushes only when
+  `README.md` or `generated/` actually changed
+- `concurrency: update-profile` with `cancel-in-progress`
+
+Required repository settings: Actions enabled with `Read and write` workflow
+permissions, and the workflow's built-in `GITHUB_TOKEN` passed to the build step
+(already wired in the YAML). No personal access token or secret is needed.
+
+The repository must be named exactly `JawirJateng` (the account name) for GitHub
+to render its `README.md` on the profile page. A repository with any other name
+works as a normal repository but is not shown on the profile.
+
+## First push
+
+```powershell
+git init
+git add .
+git commit -m "feat: pixel-perfect automated profile README"
+git branch -M main
+git remote add origin https://github.com/JawirJateng/JawirJateng.git
+git push -u origin main
+```
+
+If the remote repository does not exist yet, create it on GitHub first (public,
+empty, no README), then push. After the first push, open the Actions tab and run
+`Update profile` once with `Run workflow`; the scheduled run takes over from
+there.
+
+
+## Configuration
+
+`profile.json`
+
+| key | meaning |
+| --- | --- |
+| `username` | account rendered and fetched |
+| `about.name` | display name; falls back to the GitHub profile name |
+| `about.tagline`, `about.line2` | About copy, wrapped to the reference's two lines |
+| `projects.featured` | repository names pinned to the four cards |
+| `projects.max` | card count; the layout has fixed slots for four |
+| `projects.include_forks` | allow forks in the fallback ordering |
+| `activity.weeks` | contribution calendar width, 26 weeks |
+| `activity.timezone` | account timezone recorded in the README data comment |
+| `monitor.enabled` | blank monitor by default; `true` draws a terminal feed into the derived header only |
+
+## Data sources
+
+| figure | source | notes |
+| --- | --- | --- |
+| About counts | `GET /users/{login}` and repo star sum (forks excluded) | |
+| COMMITS | GraphQL `totalCommitContributions` with a token, else `GET /search/commits` filtered to the same window | commits authored in the last 12 months, default branches only |
+| PULL REQUESTS | `GET /search/issues?q=author:…+type:pr` | all pull requests authored by the account |
+| STARS | sum of `stargazers_count` over non-fork public repos | current total |
+| BEST STREAK | longest consecutive run of days with contributions | within the 12-month contribution calendar |
+| Activity grid | GraphQL contribution calendar, else `github.com/users/{login}/contributions` | the public page covers public contributions only; the README comment records which source ran |
+| THIS YEAR | `totalContributions` for the trailing year, as GitHub reports it | day keys follow the account timezone in `activity.timezone` |
+
+Missing values render `—`; no placeholder number is ever invented.
+
+## Visual QA and known deviations
+
+`generated/preview.png` is compared with
+`references/github_profile_readme_combined_reference.png` (880x1564) after every
+build. Current pixel difference, threshold 24/255:
+
+| section | difference |
+| --- | --- |
+| header | 0.00% |
+| stats | 0.12% |
+| activity | 1.90% |
+| projects heading | 2.02% |
+| about | 3.85% |
+| whole page | 3.66% |
+
+Documented limitations, none of them silent redesigns:
+
+- The reference SVGs outline their body and monospace text as shapes, so the
+  original font names are not recoverable. Inter Regular/ExtraBold and JetBrains
+  Mono are bundled and fitted to the measured ink boxes; Pixel Operator supplies
+  the card titles, and the pixel headings are drawn from glyph cells lifted from
+  the references.
+- Reference project thumbnails are raster artwork that is not part of repository
+  metadata. Each card uses a deterministic language-coloured pixel badge instead,
+  so the card geometry matches but the artwork does not.
+- Card descriptions come from live repository metadata, so their text differs from
+  the reference copy even when wrapping and clipping behave the same.
+- The reference places the second project row about 5px higher than the first.
+  The generator uses one consistent card grid instead of copying that
+  inconsistency.
+
+
+## Troubleshooting
+
+- `graphql unusable: …` — no token or the token lacks `read:user`; the build
+  falls back to REST and the public contribution page and says so in README.
+- `warning: featured repository 'X' is missing or private; skipped` — fix the
+  name in `profile.json`; the card slot stays empty instead of faking a repo.
+- `warning: no icon mapping for language 'X'` — add the language to
+  `LANG_ICONS` in `src/sections.py` and fetch the icon with
+  `python tools/fetch_icons.py`.
+- Text overflowing a card — shorten `about.tagline`, not the layout: geometry
+  in `src/layout.py` is measured from the references.
+- `generated/preview.png` looks right but GitHub shows old art — the images are
+  committed, so a stale commit means the workflow's change detection failed;
+  run `workflow_dispatch` and read the job summary.

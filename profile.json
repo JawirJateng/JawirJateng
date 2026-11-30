@@ -1,0 +1,25 @@
+{
+  "username": "JawirJateng",
+  "about": {
+    "name": "Yudhistira.",
+    "tagline": "Geography student. GIS, remote sensing, and web development.",
+    "line2": ""
+  },
+  "projects": {
+    "featured": [
+      "Wallpaper-Pixel",
+      "Orbita",
+      "Nusantara-Disaster",
+      "Weather-Dashboard"
+    ],
+    "max": 4,
+    "include_forks": false
+  },
+  "activity": {
+    "weeks": 26,
+    "timezone": "Asia/Jakarta"
+  },
+  "monitor": {
+    "enabled": false
+  }
+}

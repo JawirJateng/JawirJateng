@@ -1,0 +1,2337 @@
+{
+ "user": {
+  "login": "JawirJateng",
+  "id": 299367333,
+  "node_id": "U_kgDOEdf7pQ",
+  "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+  "gravatar_id": "",
+  "url": "https://api.github.com/users/JawirJateng",
+  "html_url": "https://github.com/JawirJateng",
+  "followers_url": "https://api.github.com/users/JawirJateng/followers",
+  "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+  "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+  "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+  "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+  "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+  "repos_url": "https://api.github.com/users/JawirJateng/repos",
+  "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+  "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+  "type": "User",
+  "user_view_type": "public",
+  "site_admin": false,
+  "name": "Yudhistira.",
+  "company": null,
+  "blog": "https://yudhistira18.vercel.app/",
+  "location": null,
+  "email": null,
+  "hireable": null,
+  "bio": "NNN",
+  "twitter_username": null,
+  "public_repos": 8,
+  "public_gists": 0,
+  "followers": 0,
+  "following": 0,
+  "created_at": "2026-07-03T03:45:54Z",
+  "updated_at": "2026-11-26T18:33:42Z"
+ },
+ "repos": [
+  {
+   "id": 1352360842,
+   "node_id": "R_kgDOUJtjig",
+   "name": "JawirJateng",
+   "full_name": "JawirJateng/JawirJateng",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/JawirJateng",
+   "description": null,
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/JawirJateng",
+   "forks_url": "https://api.github.com/repos/JawirJateng/JawirJateng/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/JawirJateng/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/JawirJateng/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/JawirJateng/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/JawirJateng/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/JawirJateng/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/JawirJateng/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/JawirJateng/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/JawirJateng/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/JawirJateng/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/JawirJateng/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/JawirJateng/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/JawirJateng/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/JawirJateng/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/JawirJateng/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/JawirJateng/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/JawirJateng/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/JawirJateng/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/JawirJateng/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/JawirJateng/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/JawirJateng/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/JawirJateng/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/JawirJateng/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/JawirJateng/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/JawirJateng/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/JawirJateng/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/JawirJateng/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/JawirJateng/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/JawirJateng/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/JawirJateng/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/JawirJateng/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/JawirJateng/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/JawirJateng/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/JawirJateng/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/JawirJateng/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/JawirJateng/deployments",
+   "created_at": "2026-08-31T12:00:49Z",
+   "updated_at": "2026-11-29T22:22:02Z",
+   "pushed_at": "2026-11-29T22:32:43Z",
+   "git_url": "git://github.com/JawirJateng/JawirJateng.git",
+   "ssh_url": "git@github.com:JawirJateng/JawirJateng.git",
+   "clone_url": "https://github.com/JawirJateng/JawirJateng.git",
+   "svn_url": "https://github.com/JawirJateng/JawirJateng",
+   "homepage": null,
+   "size": 1100,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "Python",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 0,
+   "default_branch": "main"
+  },
+  {
+   "id": 1477062904,
+   "node_id": "R_kgDOWAow-A",
+   "name": "Wallpaper-Pixel",
+   "full_name": "JawirJateng/Wallpaper-Pixel",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Wallpaper-Pixel",
+   "description": null,
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Wallpaper-Pixel/deployments",
+   "created_at": "2026-11-29T21:09:18Z",
+   "updated_at": "2026-11-29T21:36:09Z",
+   "pushed_at": "2026-11-29T21:29:07Z",
+   "git_url": "git://github.com/JawirJateng/Wallpaper-Pixel.git",
+   "ssh_url": "git@github.com:JawirJateng/Wallpaper-Pixel.git",
+   "clone_url": "https://github.com/JawirJateng/Wallpaper-Pixel.git",
+   "svn_url": "https://github.com/JawirJateng/Wallpaper-Pixel",
+   "homepage": null,
+   "size": 216,
+   "stargazers_count": 1,
+   "watchers_count": 1,
+   "language": "HTML",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 1,
+   "default_branch": "main"
+  },
+  {
+   "id": 1473081269,
+   "node_id": "R_kgDOV81vtQ",
+   "name": "Orbita",
+   "full_name": "JawirJateng/Orbita",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Orbita",
+   "description": null,
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Orbita",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Orbita/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Orbita/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Orbita/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Orbita/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Orbita/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Orbita/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Orbita/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Orbita/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Orbita/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Orbita/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Orbita/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Orbita/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Orbita/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Orbita/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Orbita/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Orbita/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Orbita/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Orbita/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Orbita/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Orbita/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Orbita/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Orbita/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Orbita/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Orbita/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Orbita/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Orbita/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Orbita/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Orbita/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Orbita/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Orbita/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Orbita/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Orbita/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Orbita/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Orbita/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Orbita/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Orbita/deployments",
+   "created_at": "2026-11-26T11:40:53Z",
+   "updated_at": "2026-11-29T15:50:51Z",
+   "pushed_at": "2026-11-26T11:42:51Z",
+   "git_url": "git://github.com/JawirJateng/Orbita.git",
+   "ssh_url": "git@github.com:JawirJateng/Orbita.git",
+   "clone_url": "https://github.com/JawirJateng/Orbita.git",
+   "svn_url": "https://github.com/JawirJateng/Orbita",
+   "homepage": null,
+   "size": 6549,
+   "stargazers_count": 1,
+   "watchers_count": 1,
+   "language": "Python",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 1,
+   "default_branch": "main"
+  },
+  {
+   "id": 1443378283,
+   "node_id": "R_kgDOVgg0aw",
+   "name": "Nusantara-Disaster",
+   "full_name": "JawirJateng/Nusantara-Disaster",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Nusantara-Disaster",
+   "description": "A geospatial-based disaster monitoring and information platform for Indonesia, providing interactive mapping, real-time disaster updates, statistics, and trusted information sources.",
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Nusantara-Disaster/deployments",
+   "created_at": "2026-11-02T19:11:29Z",
+   "updated_at": "2026-11-15T09:25:09Z",
+   "pushed_at": "2026-11-17T08:52:39Z",
+   "git_url": "git://github.com/JawirJateng/Nusantara-Disaster.git",
+   "ssh_url": "git@github.com:JawirJateng/Nusantara-Disaster.git",
+   "clone_url": "https://github.com/JawirJateng/Nusantara-Disaster.git",
+   "svn_url": "https://github.com/JawirJateng/Nusantara-Disaster",
+   "homepage": "https://ndw-frontend-amber.vercel.app",
+   "size": 547,
+   "stargazers_count": 1,
+   "watchers_count": 1,
+   "language": "JavaScript",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 1,
+   "default_branch": "main"
+  },
+  {
+   "id": 1441002297,
+   "node_id": "R_kgDOVePzOQ",
+   "name": "Weather-Dashboard",
+   "full_name": "JawirJateng/Weather-Dashboard",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Weather-Dashboard",
+   "description": "A modern, minimalist weather dashboard built with Next.js, React, and TypeScript, powered by the free Open-Meteo API. Features real-time weather data, hourly forecasts, 7-day forecasts, and location search.",
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Weather-Dashboard/deployments",
+   "created_at": "2026-10-31T15:41:22Z",
+   "updated_at": "2026-10-31T15:48:55Z",
+   "pushed_at": "2026-10-31T15:48:52Z",
+   "git_url": "git://github.com/JawirJateng/Weather-Dashboard.git",
+   "ssh_url": "git@github.com:JawirJateng/Weather-Dashboard.git",
+   "clone_url": "https://github.com/JawirJateng/Weather-Dashboard.git",
+   "svn_url": "https://github.com/JawirJateng/Weather-Dashboard",
+   "homepage": null,
+   "size": 48,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "TypeScript",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 0,
+   "default_branch": "main"
+  },
+  {
+   "id": 1440958318,
+   "node_id": "R_kgDOVeNHbg",
+   "name": "To-Do-List",
+   "full_name": "JawirJateng/To-Do-List",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/To-Do-List",
+   "description": "Aplikasi To-Do List modern berbasis Vanilla JavaScript dan LocalStorage",
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/To-Do-List",
+   "forks_url": "https://api.github.com/repos/JawirJateng/To-Do-List/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/To-Do-List/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/To-Do-List/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/To-Do-List/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/To-Do-List/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/To-Do-List/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/To-Do-List/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/To-Do-List/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/To-Do-List/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/To-Do-List/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/To-Do-List/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/To-Do-List/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/To-Do-List/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/To-Do-List/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/To-Do-List/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/To-Do-List/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/To-Do-List/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/To-Do-List/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/To-Do-List/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/To-Do-List/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/To-Do-List/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/To-Do-List/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/To-Do-List/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/To-Do-List/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/To-Do-List/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/To-Do-List/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/To-Do-List/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/To-Do-List/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/To-Do-List/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/To-Do-List/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/To-Do-List/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/To-Do-List/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/To-Do-List/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/To-Do-List/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/To-Do-List/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/To-Do-List/deployments",
+   "created_at": "2026-10-31T14:52:14Z",
+   "updated_at": "2026-10-31T15:03:44Z",
+   "pushed_at": "2026-10-31T14:59:08Z",
+   "git_url": "git://github.com/JawirJateng/To-Do-List.git",
+   "ssh_url": "git@github.com:JawirJateng/To-Do-List.git",
+   "clone_url": "https://github.com/JawirJateng/To-Do-List.git",
+   "svn_url": "https://github.com/JawirJateng/To-Do-List",
+   "homepage": "",
+   "size": 18,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "JavaScript",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 0,
+   "default_branch": "main"
+  },
+  {
+   "id": 1353545663,
+   "node_id": "R_kgDOUK13vw",
+   "name": "Crud-Website",
+   "full_name": "JawirJateng/Crud-Website",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Crud-Website",
+   "description": "A modern Laravel CRUD management system with role-based authentication, admin dashboard, and minimalist UI design. Built with Laravel, MySQL, and modern frontend technologies.",
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Crud-Website",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Crud-Website/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Crud-Website/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Crud-Website/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Crud-Website/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Crud-Website/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Crud-Website/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Crud-Website/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Crud-Website/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Crud-Website/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Crud-Website/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Crud-Website/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Crud-Website/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Crud-Website/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Crud-Website/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Crud-Website/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Crud-Website/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Crud-Website/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Crud-Website/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Crud-Website/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Crud-Website/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Crud-Website/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Crud-Website/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Crud-Website/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Crud-Website/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Crud-Website/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Crud-Website/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Crud-Website/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Crud-Website/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Crud-Website/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Crud-Website/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Crud-Website/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Crud-Website/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Crud-Website/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Crud-Website/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Crud-Website/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Crud-Website/deployments",
+   "created_at": "2026-09-01T12:26:49Z",
+   "updated_at": "2026-10-31T14:30:02Z",
+   "pushed_at": "2026-10-31T14:29:58Z",
+   "git_url": "git://github.com/JawirJateng/Crud-Website.git",
+   "ssh_url": "git@github.com:JawirJateng/Crud-Website.git",
+   "clone_url": "https://github.com/JawirJateng/Crud-Website.git",
+   "svn_url": "https://github.com/JawirJateng/Crud-Website",
+   "homepage": null,
+   "size": 113,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "Blade",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 0,
+   "default_branch": "main"
+  },
+  {
+   "id": 1352280934,
+   "node_id": "R_kgDOUJorZg",
+   "name": "Portofolio-Yudhistira",
+   "full_name": "JawirJateng/Portofolio-Yudhistira",
+   "private": false,
+   "owner": {
+    "login": "JawirJateng",
+    "id": 299367333,
+    "node_id": "U_kgDOEdf7pQ",
+    "avatar_url": "https://avatars.githubusercontent.com/u/299367333?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/JawirJateng",
+    "html_url": "https://github.com/JawirJateng",
+    "followers_url": "https://api.github.com/users/JawirJateng/followers",
+    "following_url": "https://api.github.com/users/JawirJateng/following{/other_user}",
+    "gists_url": "https://api.github.com/users/JawirJateng/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/JawirJateng/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/JawirJateng/subscriptions",
+    "organizations_url": "https://api.github.com/users/JawirJateng/orgs",
+    "repos_url": "https://api.github.com/users/JawirJateng/repos",
+    "events_url": "https://api.github.com/users/JawirJateng/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/JawirJateng/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+   },
+   "html_url": "https://github.com/JawirJateng/Portofolio-Yudhistira",
+   "description": "A modern, responsive portfolio website built with Next.js and Tailwind CSS, showcasing projects, skills, and professional experience.",
+   "fork": false,
+   "url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira",
+   "forks_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/forks",
+   "keys_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/keys{/key_id}",
+   "collaborators_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/collaborators{/collaborator}",
+   "teams_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/teams",
+   "hooks_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/hooks",
+   "issue_events_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/issues/events{/number}",
+   "events_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/events",
+   "assignees_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/assignees{/user}",
+   "branches_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/branches{/branch}",
+   "tags_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/tags",
+   "blobs_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/git/blobs{/sha}",
+   "git_tags_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/git/tags{/sha}",
+   "git_refs_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/git/refs{/sha}",
+   "trees_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/git/trees{/sha}",
+   "statuses_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/statuses/{sha}",
+   "languages_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/languages",
+   "stargazers_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/stargazers",
+   "contributors_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/contributors",
+   "subscribers_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/subscribers",
+   "subscription_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/subscription",
+   "commits_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/commits{/sha}",
+   "git_commits_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/git/commits{/sha}",
+   "comments_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/comments{/number}",
+   "issue_comment_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/issues/comments{/number}",
+   "contents_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/contents/{+path}",
+   "compare_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/compare/{base}...{head}",
+   "merges_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/merges",
+   "archive_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/{archive_format}{/ref}",
+   "downloads_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/downloads",
+   "issues_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/issues{/number}",
+   "pulls_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/pulls{/number}",
+   "milestones_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/milestones{/number}",
+   "notifications_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/notifications{?since,all,participating}",
+   "labels_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/labels{/name}",
+   "releases_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/releases{/id}",
+   "deployments_url": "https://api.github.com/repos/JawirJateng/Portofolio-Yudhistira/deployments",
+   "created_at": "2026-08-31T10:26:58Z",
+   "updated_at": "2026-09-01T12:28:01Z",
+   "pushed_at": "2026-08-31T11:54:54Z",
+   "git_url": "git://github.com/JawirJateng/Portofolio-Yudhistira.git",
+   "ssh_url": "git@github.com:JawirJateng/Portofolio-Yudhistira.git",
+   "clone_url": "https://github.com/JawirJateng/Portofolio-Yudhistira.git",
+   "svn_url": "https://github.com/JawirJateng/Portofolio-Yudhistira",
+   "homepage": "https://portofolio-yudhistira.vercel.app",
+   "size": 87,
+   "stargazers_count": 0,
+   "watchers_count": 0,
+   "language": "TypeScript",
+   "has_issues": true,
+   "has_projects": true,
+   "has_downloads": false,
+   "has_wiki": true,
+   "has_pages": false,
+   "has_discussions": false,
+   "forks_count": 0,
+   "mirror_url": null,
+   "archived": false,
+   "disabled": false,
+   "open_issues_count": 0,
+   "license": null,
+   "allow_forking": true,
+   "is_template": false,
+   "web_commit_signoff_required": false,
+   "has_pull_requests": true,
+   "pull_request_creation_policy": "all",
+   "topics": [],
+   "visibility": "public",
+   "forks": 0,
+   "open_issues": 0,
+   "watchers": 0,
+   "default_branch": "main"
+  }
+ ],
+ "calendar": {
+  "source": "public contribution page (public contributions only)",
+  "private": false,
+  "days": [
+   [
+    "2025-11-30",
+    0
+   ],
+   [
+    "2025-12-07",
+    0
+   ],
+   [
+    "2025-12-14",
+    0
+   ],
+   [
+    "2025-12-21",
+    0
+   ],
+   [
+    "2025-12-28",
+    0
+   ],
+   [
+    "2026-01-04",
+    0
+   ],
+   [
+    "2026-01-11",
+    0
+   ],
+   [
+    "2026-01-18",
+    0
+   ],
+   [
+    "2026-01-25",
+    0
+   ],
+   [
+    "2026-02-01",
+    0
+   ],
+   [
+    "2026-02-08",
+    0
+   ],
+   [
+    "2026-02-15",
+    0
+   ],
+   [
+    "2026-02-22",
+    0
+   ],
+   [
+    "2026-03-01",
+    0
+   ],
+   [
+    "2026-03-08",
+    0
+   ],
+   [
+    "2026-03-15",
+    0
+   ],
+   [
+    "2026-03-22",
+    0
+   ],
+   [
+    "2026-03-29",
+    0
+   ],
+   [
+    "2026-04-05",
+    0
+   ],
+   [
+    "2026-04-12",
+    0
+   ],
+   [
+    "2026-04-19",
+    0
+   ],
+   [
+    "2026-04-26",
+    0
+   ],
+   [
+    "2026-05-03",
+    0
+   ],
+   [
+    "2026-05-10",
+    0
+   ],
+   [
+    "2026-05-17",
+    0
+   ],
+   [
+    "2026-05-24",
+    0
+   ],
+   [
+    "2026-05-31",
+    0
+   ],
+   [
+    "2026-06-07",
+    0
+   ],
+   [
+    "2026-06-14",
+    0
+   ],
+   [
+    "2026-06-21",
+    0
+   ],
+   [
+    "2026-06-28",
+    0
+   ],
+   [
+    "2026-07-05",
+    0
+   ],
+   [
+    "2026-07-12",
+    0
+   ],
+   [
+    "2026-07-19",
+    0
+   ],
+   [
+    "2026-07-26",
+    0
+   ],
+   [
+    "2026-08-02",
+    0
+   ],
+   [
+    "2026-08-09",
+    0
+   ],
+   [
+    "2026-08-16",
+    0
+   ],
+   [
+    "2026-08-23",
+    0
+   ],
+   [
+    "2026-08-30",
+    0
+   ],
+   [
+    "2026-09-06",
+    0
+   ],
+   [
+    "2026-09-13",
+    0
+   ],
+   [
+    "2026-09-20",
+    0
+   ],
+   [
+    "2026-09-27",
+    0
+   ],
+   [
+    "2026-10-04",
+    0
+   ],
+   [
+    "2026-10-11",
+    0
+   ],
+   [
+    "2026-10-18",
+    0
+   ],
+   [
+    "2026-10-25",
+    0
+   ],
+   [
+    "2026-11-01",
+    0
+   ],
+   [
+    "2026-11-08",
+    0
+   ],
+   [
+    "2026-11-15",
+    4
+   ],
+   [
+    "2026-11-22",
+    0
+   ],
+   [
+    "2026-11-29",
+    1
+   ],
+   [
+    "2025-12-01",
+    0
+   ],
+   [
+    "2025-12-08",
+    0
+   ],
+   [
+    "2025-12-15",
+    0
+   ],
+   [
+    "2025-12-22",
+    0
+   ],
+   [
+    "2025-12-29",
+    0
+   ],
+   [
+    "2026-01-05",
+    0
+   ],
+   [
+    "2026-01-12",
+    0
+   ],
+   [
+    "2026-01-19",
+    0
+   ],
+   [
+    "2026-01-26",
+    0
+   ],
+   [
+    "2026-02-02",
+    0
+   ],
+   [
+    "2026-02-09",
+    0
+   ],
+   [
+    "2026-02-16",
+    0
+   ],
+   [
+    "2026-02-23",
+    0
+   ],
+   [
+    "2026-03-02",
+    0
+   ],
+   [
+    "2026-03-09",
+    0
+   ],
+   [
+    "2026-03-16",
+    0
+   ],
+   [
+    "2026-03-23",
+    0
+   ],
+   [
+    "2026-03-30",
+    0
+   ],
+   [
+    "2026-04-06",
+    0
+   ],
+   [
+    "2026-04-13",
+    0
+   ],
+   [
+    "2026-04-20",
+    0
+   ],
+   [
+    "2026-04-27",
+    0
+   ],
+   [
+    "2026-05-04",
+    0
+   ],
+   [
+    "2026-05-11",
+    0
+   ],
+   [
+    "2026-05-18",
+    0
+   ],
+   [
+    "2026-05-25",
+    0
+   ],
+   [
+    "2026-06-01",
+    0
+   ],
+   [
+    "2026-06-08",
+    0
+   ],
+   [
+    "2026-06-15",
+    0
+   ],
+   [
+    "2026-06-22",
+    0
+   ],
+   [
+    "2026-06-29",
+    0
+   ],
+   [
+    "2026-07-06",
+    0
+   ],
+   [
+    "2026-07-13",
+    0
+   ],
+   [
+    "2026-07-20",
+    0
+   ],
+   [
+    "2026-07-27",
+    0
+   ],
+   [
+    "2026-08-03",
+    0
+   ],
+   [
+    "2026-08-10",
+    0
+   ],
+   [
+    "2026-08-17",
+    0
+   ],
+   [
+    "2026-08-24",
+    0
+   ],
+   [
+    "2026-08-31",
+    13
+   ],
+   [
+    "2026-09-07",
+    0
+   ],
+   [
+    "2026-09-14",
+    0
+   ],
+   [
+    "2026-09-21",
+    0
+   ],
+   [
+    "2026-09-28",
+    0
+   ],
+   [
+    "2026-10-05",
+    0
+   ],
+   [
+    "2026-10-12",
+    0
+   ],
+   [
+    "2026-10-19",
+    0
+   ],
+   [
+    "2026-10-26",
+    0
+   ],
+   [
+    "2026-11-02",
+    1
+   ],
+   [
+    "2026-11-09",
+    0
+   ],
+   [
+    "2026-11-16",
+    7
+   ],
+   [
+    "2026-11-23",
+    0
+   ],
+   [
+    "2026-11-30",
+    5
+   ],
+   [
+    "2025-12-02",
+    0
+   ],
+   [
+    "2025-12-09",
+    0
+   ],
+   [
+    "2025-12-16",
+    0
+   ],
+   [
+    "2025-12-23",
+    0
+   ],
+   [
+    "2025-12-30",
+    0
+   ],
+   [
+    "2026-01-06",
+    0
+   ],
+   [
+    "2026-01-13",
+    0
+   ],
+   [
+    "2026-01-20",
+    0
+   ],
+   [
+    "2026-01-27",
+    0
+   ],
+   [
+    "2026-02-03",
+    0
+   ],
+   [
+    "2026-02-10",
+    0
+   ],
+   [
+    "2026-02-17",
+    0
+   ],
+   [
+    "2026-02-24",
+    0
+   ],
+   [
+    "2026-03-03",
+    0
+   ],
+   [
+    "2026-03-10",
+    0
+   ],
+   [
+    "2026-03-17",
+    0
+   ],
+   [
+    "2026-03-24",
+    0
+   ],
+   [
+    "2026-03-31",
+    0
+   ],
+   [
+    "2026-04-07",
+    0
+   ],
+   [
+    "2026-04-14",
+    0
+   ],
+   [
+    "2026-04-21",
+    0
+   ],
+   [
+    "2026-04-28",
+    0
+   ],
+   [
+    "2026-05-05",
+    0
+   ],
+   [
+    "2026-05-12",
+    0
+   ],
+   [
+    "2026-05-19",
+    0
+   ],
+   [
+    "2026-05-26",
+    0
+   ],
+   [
+    "2026-06-02",
+    0
+   ],
+   [
+    "2026-06-09",
+    0
+   ],
+   [
+    "2026-06-16",
+    0
+   ],
+   [
+    "2026-06-23",
+    0
+   ],
+   [
+    "2026-06-30",
+    0
+   ],
+   [
+    "2026-07-07",
+    0
+   ],
+   [
+    "2026-07-14",
+    0
+   ],
+   [
+    "2026-07-21",
+    0
+   ],
+   [
+    "2026-07-28",
+    0
+   ],
+   [
+    "2026-08-04",
+    0
+   ],
+   [
+    "2026-08-11",
+    0
+   ],
+   [
+    "2026-08-18",
+    0
+   ],
+   [
+    "2026-08-25",
+    0
+   ],
+   [
+    "2026-09-01",
+    1
+   ],
+   [
+    "2026-09-08",
+    0
+   ],
+   [
+    "2026-09-15",
+    0
+   ],
+   [
+    "2026-09-22",
+    0
+   ],
+   [
+    "2026-09-29",
+    0
+   ],
+   [
+    "2026-10-06",
+    0
+   ],
+   [
+    "2026-10-13",
+    0
+   ],
+   [
+    "2026-10-20",
+    0
+   ],
+   [
+    "2026-10-27",
+    0
+   ],
+   [
+    "2026-11-03",
+    7
+   ],
+   [
+    "2026-11-10",
+    0
+   ],
+   [
+    "2026-11-17",
+    1
+   ],
+   [
+    "2026-11-24",
+    0
+   ],
+   [
+    "2025-12-03",
+    0
+   ],
+   [
+    "2025-12-10",
+    0
+   ],
+   [
+    "2025-12-17",
+    0
+   ],
+   [
+    "2025-12-24",
+    0
+   ],
+   [
+    "2025-12-31",
+    0
+   ],
+   [
+    "2026-01-07",
+    0
+   ],
+   [
+    "2026-01-14",
+    0
+   ],
+   [
+    "2026-01-21",
+    0
+   ],
+   [
+    "2026-01-28",
+    0
+   ],
+   [
+    "2026-02-04",
+    0
+   ],
+   [
+    "2026-02-11",
+    0
+   ],
+   [
+    "2026-02-18",
+    0
+   ],
+   [
+    "2026-02-25",
+    0
+   ],
+   [
+    "2026-03-04",
+    0
+   ],
+   [
+    "2026-03-11",
+    0
+   ],
+   [
+    "2026-03-18",
+    0
+   ],
+   [
+    "2026-03-25",
+    0
+   ],
+   [
+    "2026-04-01",
+    0
+   ],
+   [
+    "2026-04-08",
+    0
+   ],
+   [
+    "2026-04-15",
+    0
+   ],
+   [
+    "2026-04-22",
+    0
+   ],
+   [
+    "2026-04-29",
+    0
+   ],
+   [
+    "2026-05-06",
+    0
+   ],
+   [
+    "2026-05-13",
+    0
+   ],
+   [
+    "2026-05-20",
+    0
+   ],
+   [
+    "2026-05-27",
+    0
+   ],
+   [
+    "2026-06-03",
+    0
+   ],
+   [
+    "2026-06-10",
+    0
+   ],
+   [
+    "2026-06-17",
+    0
+   ],
+   [
+    "2026-06-24",
+    0
+   ],
+   [
+    "2026-07-01",
+    0
+   ],
+   [
+    "2026-07-08",
+    0
+   ],
+   [
+    "2026-07-15",
+    0
+   ],
+   [
+    "2026-07-22",
+    0
+   ],
+   [
+    "2026-07-29",
+    0
+   ],
+   [
+    "2026-08-05",
+    0
+   ],
+   [
+    "2026-08-12",
+    0
+   ],
+   [
+    "2026-08-19",
+    0
+   ],
+   [
+    "2026-08-26",
+    0
+   ],
+   [
+    "2026-09-02",
+    0
+   ],
+   [
+    "2026-09-09",
+    0
+   ],
+   [
+    "2026-09-16",
+    0
+   ],
+   [
+    "2026-09-23",
+    0
+   ],
+   [
+    "2026-09-30",
+    0
+   ],
+   [
+    "2026-10-07",
+    0
+   ],
+   [
+    "2026-10-14",
+    0
+   ],
+   [
+    "2026-10-21",
+    0
+   ],
+   [
+    "2026-10-28",
+    0
+   ],
+   [
+    "2026-11-04",
+    1
+   ],
+   [
+    "2026-11-11",
+    0
+   ],
+   [
+    "2026-11-18",
+    0
+   ],
+   [
+    "2026-11-25",
+    0
+   ],
+   [
+    "2025-12-04",
+    0
+   ],
+   [
+    "2025-12-11",
+    0
+   ],
+   [
+    "2025-12-18",
+    0
+   ],
+   [
+    "2025-12-25",
+    0
+   ],
+   [
+    "2026-01-01",
+    0
+   ],
+   [
+    "2026-01-08",
+    0
+   ],
+   [
+    "2026-01-15",
+    0
+   ],
+   [
+    "2026-01-22",
+    0
+   ],
+   [
+    "2026-01-29",
+    0
+   ],
+   [
+    "2026-02-05",
+    0
+   ],
+   [
+    "2026-02-12",
+    0
+   ],
+   [
+    "2026-02-19",
+    0
+   ],
+   [
+    "2026-02-26",
+    0
+   ],
+   [
+    "2026-03-05",
+    0
+   ],
+   [
+    "2026-03-12",
+    0
+   ],
+   [
+    "2026-03-19",
+    0
+   ],
+   [
+    "2026-03-26",
+    0
+   ],
+   [
+    "2026-04-02",
+    0
+   ],
+   [
+    "2026-04-09",
+    0
+   ],
+   [
+    "2026-04-16",
+    0
+   ],
+   [
+    "2026-04-23",
+    0
+   ],
+   [
+    "2026-04-30",
+    0
+   ],
+   [
+    "2026-05-07",
+    0
+   ],
+   [
+    "2026-05-14",
+    0
+   ],
+   [
+    "2026-05-21",
+    0
+   ],
+   [
+    "2026-05-28",
+    0
+   ],
+   [
+    "2026-06-04",
+    0
+   ],
+   [
+    "2026-06-11",
+    0
+   ],
+   [
+    "2026-06-18",
+    0
+   ],
+   [
+    "2026-06-25",
+    0
+   ],
+   [
+    "2026-07-02",
+    0
+   ],
+   [
+    "2026-07-09",
+    0
+   ],
+   [
+    "2026-07-16",
+    0
+   ],
+   [
+    "2026-07-23",
+    0
+   ],
+   [
+    "2026-07-30",
+    0
+   ],
+   [
+    "2026-08-06",
+    0
+   ],
+   [
+    "2026-08-13",
+    0
+   ],
+   [
+    "2026-08-20",
+    0
+   ],
+   [
+    "2026-08-27",
+    0
+   ],
+   [
+    "2026-09-03",
+    0
+   ],
+   [
+    "2026-09-10",
+    0
+   ],
+   [
+    "2026-09-17",
+    0
+   ],
+   [
+    "2026-09-24",
+    0
+   ],
+   [
+    "2026-10-01",
+    0
+   ],
+   [
+    "2026-10-08",
+    0
+   ],
+   [
+    "2026-10-15",
+    0
+   ],
+   [
+    "2026-10-22",
+    0
+   ],
+   [
+    "2026-10-29",
+    0
+   ],
+   [
+    "2026-11-05",
+    0
+   ],
+   [
+    "2026-11-12",
+    0
+   ],
+   [
+    "2026-11-19",
+    0
+   ],
+   [
+    "2026-11-26",
+    2
+   ],
+   [
+    "2025-12-05",
+    0
+   ],
+   [
+    "2025-12-12",
+    0
+   ],
+   [
+    "2025-12-19",
+    0
+   ],
+   [
+    "2025-12-26",
+    0
+   ],
+   [
+    "2026-01-02",
+    0
+   ],
+   [
+    "2026-01-09",
+    0
+   ],
+   [
+    "2026-01-16",
+    0
+   ],
+   [
+    "2026-01-23",
+    0
+   ],
+   [
+    "2026-01-30",
+    0
+   ],
+   [
+    "2026-02-06",
+    0
+   ],
+   [
+    "2026-02-13",
+    0
+   ],
+   [
+    "2026-02-20",
+    0
+   ],
+   [
+    "2026-02-27",
+    0
+   ],
+   [
+    "2026-03-06",
+    0
+   ],
+   [
+    "2026-03-13",
+    0
+   ],
+   [
+    "2026-03-20",
+    0
+   ],
+   [
+    "2026-03-27",
+    0
+   ],
+   [
+    "2026-04-03",
+    0
+   ],
+   [
+    "2026-04-10",
+    0
+   ],
+   [
+    "2026-04-17",
+    0
+   ],
+   [
+    "2026-04-24",
+    0
+   ],
+   [
+    "2026-05-01",
+    0
+   ],
+   [
+    "2026-05-08",
+    0
+   ],
+   [
+    "2026-05-15",
+    0
+   ],
+   [
+    "2026-05-22",
+    0
+   ],
+   [
+    "2026-05-29",
+    0
+   ],
+   [
+    "2026-06-05",
+    0
+   ],
+   [
+    "2026-06-12",
+    0
+   ],
+   [
+    "2026-06-19",
+    0
+   ],
+   [
+    "2026-06-26",
+    0
+   ],
+   [
+    "2026-07-03",
+    1
+   ],
+   [
+    "2026-07-10",
+    0
+   ],
+   [
+    "2026-07-17",
+    0
+   ],
+   [
+    "2026-07-24",
+    0
+   ],
+   [
+    "2026-07-31",
+    0
+   ],
+   [
+    "2026-08-07",
+    0
+   ],
+   [
+    "2026-08-14",
+    0
+   ],
+   [
+    "2026-08-21",
+    0
+   ],
+   [
+    "2026-08-28",
+    0
+   ],
+   [
+    "2026-09-04",
+    0
+   ],
+   [
+    "2026-09-11",
+    0
+   ],
+   [
+    "2026-09-18",
+    0
+   ],
+   [
+    "2026-09-25",
+    0
+   ],
+   [
+    "2026-10-02",
+    0
+   ],
+   [
+    "2026-10-09",
+    0
+   ],
+   [
+    "2026-10-16",
+    0
+   ],
+   [
+    "2026-10-23",
+    0
+   ],
+   [
+    "2026-10-30",
+    0
+   ],
+   [
+    "2026-11-06",
+    0
+   ],
+   [
+    "2026-11-13",
+    0
+   ],
+   [
+    "2026-11-20",
+    0
+   ],
+   [
+    "2026-11-27",
+    0
+   ],
+   [
+    "2025-12-06",
+    0
+   ],
+   [
+    "2025-12-13",
+    0
+   ],
+   [
+    "2025-12-20",
+    0
+   ],
+   [
+    "2025-12-27",
+    0
+   ],
+   [
+    "2026-01-03",
+    0
+   ],
+   [
+    "2026-01-10",
+    0
+   ],
+   [
+    "2026-01-17",
+    0
+   ],
+   [
+    "2026-01-24",
+    0
+   ],
+   [
+    "2026-01-31",
+    0
+   ],
+   [
+    "2026-02-07",
+    0
+   ],
+   [
+    "2026-02-14",
+    0
+   ],
+   [
+    "2026-02-21",
+    0
+   ],
+   [
+    "2026-02-28",
+    0
+   ],
+   [
+    "2026-03-07",
+    0
+   ],
+   [
+    "2026-03-14",
+    0
+   ],
+   [
+    "2026-03-21",
+    0
+   ],
+   [
+    "2026-03-28",
+    0
+   ],
+   [
+    "2026-04-04",
+    0
+   ],
+   [
+    "2026-04-11",
+    0
+   ],
+   [
+    "2026-04-18",
+    0
+   ],
+   [
+    "2026-04-25",
+    0
+   ],
+   [
+    "2026-05-02",
+    0
+   ],
+   [
+    "2026-05-09",
+    0
+   ],
+   [
+    "2026-05-16",
+    0
+   ],
+   [
+    "2026-05-23",
+    0
+   ],
+   [
+    "2026-05-30",
+    0
+   ],
+   [
+    "2026-06-06",
+    0
+   ],
+   [
+    "2026-06-13",
+    0
+   ],
+   [
+    "2026-06-20",
+    0
+   ],
+   [
+    "2026-06-27",
+    0
+   ],
+   [
+    "2026-07-04",
+    0
+   ],
+   [
+    "2026-07-11",
+    0
+   ],
+   [
+    "2026-07-18",
+    0
+   ],
+   [
+    "2026-07-25",
+    0
+   ],
+   [
+    "2026-08-01",
+    0
+   ],
+   [
+    "2026-08-08",
+    0
+   ],
+   [
+    "2026-08-15",
+    0
+   ],
+   [
+    "2026-08-22",
+    0
+   ],
+   [
+    "2026-08-29",
+    0
+   ],
+   [
+    "2026-09-05",
+    0
+   ],
+   [
+    "2026-09-12",
+    0
+   ],
+   [
+    "2026-09-19",
+    0
+   ],
+   [
+    "2026-09-26",
+    0
+   ],
+   [
+    "2026-10-03",
+    0
+   ],
+   [
+    "2026-10-10",
+    0
+   ],
+   [
+    "2026-10-17",
+    0
+   ],
+   [
+    "2026-10-24",
+    0
+   ],
+   [
+    "2026-10-31",
+    8
+   ],
+   [
+    "2026-11-07",
+    0
+   ],
+   [
+    "2026-11-14",
+    0
+   ],
+   [
+    "2026-11-21",
+    0
+   ],
+   [
+    "2026-11-28",
+    0
+   ]
+  ],
+  "total": 52
+ },
+ "pull_requests": 0,
+ "commits": 39,
+ "commit_source": "search/commits, last 12 months (default branches only)"
+}

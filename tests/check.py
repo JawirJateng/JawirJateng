@@ -1,0 +1,104 @@
+"""Self-check for the generator: run `python tests/check.py`."""
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "src"))
+
+import art
+import build
+import data
+import layout
+import pixelfont
+import tokens
+
+FIXTURE = ROOT / "tests" / "fixtures" / "snapshot.json"
+
+
+def check_layout():
+    assert layout.Y_ABOUT > layout.TOP_MARGIN + layout.HEADER_H
+    assert layout.Y_STATS > layout.Y_ABOUT + layout.ABOUT_H
+    assert layout.Y_ROW1 > layout.Y_STATS + layout.STATS_H
+    assert layout.Y_ACTIVITY > layout.Y_ROW2 + layout.CARD_H
+    assert layout.Y_ACTIVITY + layout.ACTIVITY_H <= layout.PAGE_H
+
+
+def check_streaks():
+    days = [("2026-01-01", 1), ("2026-01-02", 2), ("2026-01-03", 0), ("2026-01-04", 1)]
+    assert art.streaks(days) == (1, 2), art.streaks(days)
+    assert art.streaks([]) == (0, 0)
+    assert art.streaks([("2026-01-01", 0)]) == (0, 0)
+
+
+def check_levels():
+    assert art.level(0) == 0
+    assert art.level(1) == 1
+    assert art.level(11) == 4
+
+
+def check_calendar():
+    weeks = art.calendar_weeks([("2026-03-01", 3)], 26)
+    assert len(weeks) == 26
+    assert all(len(column) == 7 for column in weeks)
+    assert 1 <= weeks[25][0] <= 4
+
+
+def check_glyphs():
+    for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789":
+        assert pixelfont.width(ch, 2) > 0
+    assert pixelfont.width("AB", 2) == 22
+    assert pixelfont.height(4) == 28
+
+
+def check_icons():
+    for language, slug in (("Python", "python"), ("HTML", "html5"), ("C++", "cpp")):
+        path = ROOT / "assets" / "icons" / f"{slug}.png"
+        assert path.exists(), path
+        assert build.sections.language_icon(language) == path
+    assert build.sections.language_icon("COBOL") is None
+
+
+def check_contribution_parse():
+    assert data._count("No contributions on March 3rd.") == 0
+    assert data._count("7 contributions on March 3rd.") == 7
+
+
+def check_fixture_build():
+    """The fixture snapshot renders and produces every committed image."""
+    result = build.build(snapshot=FIXTURE)
+    numbers = result["profile"]["stats"]
+    assert all(value != "" for value in numbers)
+    assert len(numbers) == 4
+    for name in ("header", "about", "stats", "projects_heading", "activity"):
+        assert (ROOT / "generated" / f"{name}.png").exists()
+    for index in range(1, 5):
+        assert (ROOT / "generated" / f"card_{index}.png").exists()
+
+    from PIL import Image
+    for path in (ROOT / "generated").glob("*.png"):
+        with Image.open(path) as img:
+            assert img.size[0] in (415, 422, 880), (path, img.size)
+
+    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "generated/header.png" in readme
+    assert readme.index("header.png") < readme.index("about.png") < readme.index("stats.png")
+    assert readme.index("stats.png") < readme.index("card_1.png")
+    assert readme.index("card_4.png") < readme.index("activity.png")
+
+    if any(project for project in result["profile"]["project_rows"][0]):
+        assert "https://github.com/" in readme
+
+
+CHECKS = [value for name, value in sorted(globals().items()) if name.startswith("check_")]
+
+
+def main():
+    for check in CHECKS:
+        check()
+        print(f"ok  {check.__name__}")
+    print(f"{len(CHECKS)} checks passed")
+
+
+if __name__ == "__main__":
+    main()
