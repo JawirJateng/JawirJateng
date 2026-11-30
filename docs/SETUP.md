@@ -123,7 +123,8 @@ hash covers the file's bytes (one hash for the five sections, one per card), so 
 changes exactly when the picture changes.
 
 Cards still need a rebuild to appear: a push in a project repository dispatches one,
-the daily run catches anything else.
+the 15-minute scheduled run catches description and metadata edits (GitHub sends no
+event for those), and `Run workflow` forces it immediately.
 
 ## Visual QA and known deviations
 
