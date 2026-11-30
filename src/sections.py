@@ -29,6 +29,7 @@ BADGE_ICONS = {
     "elixir": "elixir", "haskell": "haskell", "matlab": "matlab", "perl": "perl",
     "figma": "figma", "unity": "unity", "blender": "blender",
     "solidity": "solidity", "latex": "latex", "markdown": "markdown", "vim": "vim",
+    "qgis": "qgis", "arcgis": "arcgis", "argis": "arcgis",
 }
 
 LANG_ICONS = {
@@ -133,9 +134,9 @@ def badge_border(icon_path):
 
 
 def draw_badges(page, techs, base=0):
-    """Technology badges, left to right, stopping when the row would overflow."""
+    """Technology badges in rows, wrapping when the next badge would overflow."""
     b = layout.BADGES
-    limit = layout.PAGE_W - b["right"]
+    limit = b["limit_x"]
     top = base + b["y"]
     x = b["x"]
     for label in techs:
@@ -153,8 +154,9 @@ def draw_badges(page, techs, base=0):
             icon_w = max(1, round(icon.width * icon_h / icon.height))
         lead = icon_w + b["gap"] if icon_w else 0
         width = b["pad"] + lead + label_w + b["tail"]
-        if x + width > limit:
-            break
+        if x + width > limit:            # wrap to the next badge row
+            x = b["x"]
+            top += b["height"] + b["row_gap"]
         page.alpha_composite(
             draw.badge(width, b["height"], b["radius"], tokens.BADGE_FILL,
                        badge_border(icon_path)), (x, top))

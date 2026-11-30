@@ -41,16 +41,17 @@ ABOUT = {
 # geometry from references/About.svg is untouched.
 BADGES = {
     "x": 36,
-    "y": 198,
-    "height": 26,
-    "radius": 3,
-    "pad": 3,          # left inset: the icon sits nearly flush with the border
-    "tail": 9,         # right inset after the label
-    "icon": 24,
-    "gap": 4,
+    "y": 148,          # between the tagline and the meta line
+    "height": 14,
+    "row_gap": 2,
+    "radius": 2,
+    "pad": 2,
+    "tail": 8,
+    "icon": 11,
+    "gap": 5,
     "spacing": 7,
     "block": 1,
-    "right": 36,
+    "limit_x": 700,    # stay clear of the avatar frame at x=726
 }
 
 # ---- Stats (card-relative) -------------------------------------------------

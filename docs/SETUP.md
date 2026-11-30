@@ -93,7 +93,7 @@ there.
 | `about.name` | display name; falls back to the GitHub profile name |
 | `about.tagline` | overrides the GitHub bio; leave empty to use the bio as-is |
 | `about.line2` | second About line; when set it replaces the generated sentence entirely |
-| `about.techs` | technology badges drawn in About; labels are matched to bundled icons, unmapped ones render text-only |
+| `about.techs` | technology badges drawn in About; labels are matched to bundled icons, unmapped ones render text-only. Longer lists wrap onto a second row automatically. |
 | `projects.featured` | repository names pinned to the four cards |
 | `projects.max` | card count; the layout has fixed slots for four |
 | `projects.include_forks` | allow forks in the fallback ordering |
@@ -142,8 +142,8 @@ build. Current pixel difference, threshold 24/255:
 | stats | 0.47% |
 | activity | 2.70% |
 | projects heading | 3.06% |
-| about | 4.99% |
-| whole page | 5.10% |
+| about | 5.22% |
+| whole page | 5.14% |
 
 About is the highest because the addendum asks for a badge row the original
 `About.svg` does not contain; the card geometry, text positions and avatar are

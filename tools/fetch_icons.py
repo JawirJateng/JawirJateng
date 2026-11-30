@@ -63,6 +63,9 @@ ICONS = {
     "nextjs": "nextjs/nextjs-original",
 }
 
+# Not in Devicon: fetched from Simple Icons at the same 96px size.
+SIMPLE = {"qgis": "qgis", "arcgis": "arcgis"}
+
 ok, fail = [], []
 for name, slug in ICONS.items():
     dest = RAW / f"{name}.svg"
@@ -80,6 +83,17 @@ for name, slug in ICONS.items():
         fail.append((name, str(exc)))
 
 print("fetched", len(ok), "failed", fail)
+
+SIMPLE_URL = "https://cdn.simpleicons.org/{0}"
+for name, slug in SIMPLE.items():
+    dest = RAW / f"{name}.svg"
+    if dest.exists() and dest.stat().st_size > 100:
+        continue
+    data = urllib.request.urlopen(
+        urllib.request.Request(SIMPLE_URL.format(slug), headers={"User-Agent": "Mozilla/5.0"}),
+        timeout=30).read()
+    dest.write_bytes(data)
+    print("simple", name, len(data))
 
 # Rasterise each SVG to a 96x96 transparent PNG via headless Chrome.
 for svg in sorted(RAW.glob("*.svg")):

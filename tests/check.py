@@ -137,9 +137,18 @@ def check_badges():
         key = sections.BADGE_ICONS.get(label.strip().lower())
         assert key, label
         assert (ROOT / "assets" / "icons" / f"{key}.png").exists(), key
-    assert sections.BADGE_ICONS.get("qgis") is None  # unmapped -> text-only fallback
+    assert sections.BADGE_ICONS.get("cobol") is None  # unmapped -> text-only fallback
     assert sections.badge_icon("COBOL") is None
     assert sections.badge_icon("JavaScript").name == "javascript.png"
+
+    # Every configured badge must be drawn and stay clear of the avatar frame.
+    from PIL import Image
+    page = Image.new("RGBA", (layout.PAGE_W, layout.ABOUT_H), (0, 0, 0, 0))
+    sections.draw_badges(page, techs)
+    box = page.getbbox()
+    assert box is not None, "no badge was drawn"
+    assert box[3] <= layout.ABOUT_H, box
+    assert box[2] <= layout.ABOUT["avatar"]["x"], box
 
 
 CHECKS = [value for name, value in sorted(globals().items()) if name.startswith("check_")]

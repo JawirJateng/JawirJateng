@@ -4,7 +4,8 @@
     "name": "Yudhistira.",
     "tagline": "",
     "line2": "",
-    "techs": ["JavaScript", "PHP", "Laravel", "React", "Next.js", "Python"]
+    "techs": ["HTML", "CSS", "JavaScript", "TypeScript", "Python", "PHP", "Laravel",
+              "Next.js", "Docker", "MySQL", "Postgres", "Qgis", "ArcGIS"]
   },
   "projects": {
     "featured": [
