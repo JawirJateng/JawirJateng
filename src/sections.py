@@ -38,7 +38,7 @@ def language_icon(language):
 
 
 # ------------------------------------------------------------------------- header
-MONITOR = {"x": 338, "y": 126, "w": 216, "h": 123, "pad": 6, "size": 10, "line": 17}
+MONITOR = {"x": 338, "y": 126, "w": 216, "h": 123, "pad": 6, "size": 11, "line": 17}
 
 
 def header_image(monitor_lines=None):
