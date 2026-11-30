@@ -85,6 +85,7 @@ def check_fixture_build():
 
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     assert "generated/header.png" in readme
+    assert "generated/card_1.png?v=" in readme
     assert readme.index("header.png") < readme.index("about.png") < readme.index("stats.png")
     assert readme.index("stats.png") < readme.index("card_1.png")
     assert readme.index("card_4.png") < readme.index("activity.png")
