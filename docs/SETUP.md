@@ -76,7 +76,7 @@ there.
 | `projects.include_forks` | allow forks in the fallback ordering |
 | `activity.weeks` | contribution calendar width, 26 weeks |
 | `activity.timezone` | account timezone recorded in the README data comment |
-| `monitor.enabled` | blank monitor by default; `true` draws a terminal feed into the derived header only |
+| `monitor.enabled` | `true` draws the terminal commit feed into the derived header; `false` keeps the monitor blank |
 
 ## Data sources
 
@@ -85,6 +85,7 @@ there.
 | About name | `GET /users/{login}` `name`, unless `about.name` is set | |
 | About line | `GET /users/{login}` `bio` + the most recently pushed project | renders `<bio>. Working on <repo> right now.`, the sentence About.svg shows |
 | About counts | `GET /users/{login}` and repo star sum (forks excluded) | |
+| Header monitor | `GET /repos/{repo}/commits` for the most recently pushed projects | painted onto the derived header only; the source PNG is untouched |
 | COMMITS | GraphQL `totalCommitContributions` with a token, else `GET /search/commits` filtered to the same window | commits authored in the last 12 months, default branches only |
 | PULL REQUESTS | `GET /search/issues?q=author:â€¦+type:pr` | all pull requests authored by the account |
 | STARS | sum of `stargazers_count` over non-fork public repos | current total |
@@ -102,12 +103,16 @@ build. Current pixel difference, threshold 24/255:
 
 | section | difference |
 | --- | --- |
-| header | 0.00% |
+| header | 0.81% |
 | stats | 0.12% |
 | activity | 1.90% |
 | projects heading | 2.02% |
 | about | 3.37% |
-| whole page | 3.59% |
+| whole page | 3.82% |
+
+The header difference is the terminal feed the owner asked for: the reference
+header has a blank monitor, the generated one shows recent commit subjects inside
+the same screen rect. With `monitor.enabled: false` the header matches at 0.00%.
 
 Documented limitations, none of them silent redesigns:
 

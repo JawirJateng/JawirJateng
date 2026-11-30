@@ -11,6 +11,11 @@ TEXT_MUTED = (145, 152, 161)  # #9198a1
 ACCENT = (63, 185, 80)        # #3fb950
 RULE = (48, 54, 61)           # #30363d
 
+# Monitor feed inside the derived header: the reference screen is #04142c.
+MONITOR_BG = (4, 20, 44)
+MONITOR_HEAD = (201, 209, 217)   # #c9d1d9, the shell prompt line
+MONITOR_LINE = (126, 231, 135)   # #7ee787, the commit lines
+
 # GitHub contribution palette, exactly as the reference calendar uses it
 LEVELS = [
     (27, 34, 44),    # #1b222c

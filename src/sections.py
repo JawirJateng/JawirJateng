@@ -38,19 +38,34 @@ def language_icon(language):
 
 
 # ------------------------------------------------------------------------- header
+MONITOR = {"x": 338, "y": 126, "w": 216, "h": 123, "pad": 6, "size": 10, "line": 17}
+
+
 def header_image(monitor_lines=None):
+    """Header Polosan.png at 880 wide, optionally with a commit feed on screen.
+
+    The source PNG is never modified; the feed is painted onto the derived
+    image only, inside the measured screen rect. Text is clipped to the screen
+    and the base stays blank whenever there is nothing to show.
+    """
     src = Image.open(ROOT / "references" / "Header Polosan.png").convert("RGB")
     h = round(src.height * layout.PAGE_W / src.width)
     img = src.resize((layout.PAGE_W, h), Image.LANCZOS).convert("RGBA")
-    if monitor_lines:
-        # Screen rect (880 space) measured from Header Polosan.png.
-        sx, sy, sw, sh = 338, 127, 215, 115
-        ImageDraw.Draw(img).rectangle((sx, sy, sx + sw - 1, sy + sh - 1),
-                                      fill=tokens.BG + (255,))
-        top = sy + 12
-        for line in monitor_lines[:6]:
-            draw.put_text(img, line, sx + 10, top, tokens.FONT_MONO, 9, tokens.ACCENT)
-            top += 16
+    if not monitor_lines:
+        return img
+
+    m = MONITOR
+    screen = (m["x"], m["y"], m["x"] + m["w"] - 1, m["y"] + m["h"] - 1)
+    ImageDraw.Draw(img).rectangle(screen, fill=tokens.MONITOR_BG + (255,))
+
+    width = m["w"] - 2 * m["pad"]
+    top = m["y"] + m["pad"]
+    for index, line in enumerate(monitor_lines[:m["h"] // m["line"]]):
+        colour = tokens.MONITOR_HEAD if index == 0 else tokens.MONITOR_LINE
+        clipped = text.clip(line, tokens.FONT_MONO, m["size"], width)
+        draw.put_text(img, clipped, m["x"] + m["pad"], top,
+                      tokens.FONT_MONO, m["size"], colour)
+        top += m["line"]
     return img
 
 

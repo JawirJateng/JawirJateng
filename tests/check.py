@@ -3,6 +3,8 @@ import json
 import sys
 from pathlib import Path
 
+from PIL import Image, ImageChops
+
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
@@ -11,6 +13,7 @@ import build
 import data
 import layout
 import pixelfont
+import sections
 import tokens
 
 FIXTURE = ROOT / "tests" / "fixtures" / "snapshot.json"
@@ -88,6 +91,23 @@ def check_fixture_build():
 
     if any(project for project in result["profile"]["project_rows"][0]):
         assert "https://github.com/" in readme
+
+
+def check_monitor():
+    """The header feed only paints inside the measured screen rect."""
+    lines = ["$ git log --oneline", "Wallpaper-Pixel: Update README.md"]
+    blank = sections.header_image(None)
+    fed = sections.header_image(lines)
+    assert blank.size == fed.size
+    m = sections.MONITOR
+    inside = (m["x"], m["y"], m["x"] + m["w"], m["y"] + m["h"])
+    outside = ImageChops.difference(blank, fed).convert("L")
+    diff_box = outside.crop((0, 0, inside[0], 452)).getbbox()
+    assert diff_box is None, diff_box
+    assert outside.crop((inside[2], 0, 880, 452)).getbbox() is None
+    assert outside.crop((0, 0, 880, inside[1])).getbbox() is None
+    assert outside.crop((0, inside[3], 880, 452)).getbbox() is None
+    assert sections.header_image([]).size == blank.size
 
 
 def check_about_copy():

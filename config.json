@@ -20,6 +20,6 @@
     "timezone": "Asia/Jakarta"
   },
   "monitor": {
-    "enabled": false
+    "enabled": true
   }
 }

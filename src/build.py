@@ -72,6 +72,7 @@ def collect(token=None, snapshot=None):
         "pull_requests": client.pull_requests(cfg["username"]),
         "commits": commits,
         "commit_source": commit_source,
+        "recent_commits": client.recent_commits(cfg["username"]),
     }
 
 
@@ -164,6 +165,7 @@ def build(token=None, snapshot=None):
     user, repos = blob["user"], blob["repos"]
     calendar, pull_requests = blob["calendar"], blob["pull_requests"]
     commits, commit_source = blob["commits"], blob["commit_source"]
+    recent = blob.get("recent_commits") or []
 
     projects = pick_projects(repos, cfg)
 
@@ -181,7 +183,7 @@ def build(token=None, snapshot=None):
         "project_rows": [projects[0:2], projects[2:4]],
         "activity": {"weeks": weeks,
                      "values": [_plural(current), _plural(best), _num(calendar["total"])]},
-        "monitor_lines": _monitor(cfg, calendar),
+        "monitor_lines": _monitor(cfg, recent),
     }
 
     page = sections.compose(profile)
@@ -207,11 +209,19 @@ def _plural(value):
     return f"{value} day" if value <= 1 else f"{value} days"
 
 
-def _monitor(cfg, calendar):
-    if not cfg.get("monitor", {}).get("enabled") or not calendar["days"]:
+def _monitor(cfg, commits):
+    """Terminal feed for the derived header: a shell prompt plus recent commits.
+
+    Lines are short, sanitised and clipped to the screen by the renderer. An
+    empty commit list means no feed at all, so the monitor stays blank.
+    """
+    if not cfg.get("monitor", {}).get("enabled") or not commits:
         return None
-    latest = max(calendar["days"])[0]
-    return ["$ git log --oneline -1", f"{latest} last contribution"]
+    lines = ["$ git log --oneline"]
+    for repo, message in commits[:5]:
+        text = " ".join(str(message).split())
+        lines.append(f"{repo}: {text}"[:48])
+    return lines
 
 
 def _readme(profile, projects, cfg, calendar, commit_source):

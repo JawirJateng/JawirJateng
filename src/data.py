@@ -116,6 +116,34 @@ class GitHub:
         return (int(payload.get("total_count", 0)),
                 "search/commits, last 12 months (default branches only)")
 
+    def recent_commits(self, login, per_repo=2, limit=6):
+        """Newest commits of the user's most recently pushed repositories.
+
+        The events feed carries no commit messages for some accounts, so the
+        repository list plus the commits endpoint is used instead: it returns
+        real commit subjects and works with or without a token.
+        """
+        repos = [r for r in self.repos(login)
+                 if not r.get("fork") and r.get("pushed_at")
+                 and (r.get("name") or "").lower() != login.lower()]
+        repos.sort(key=lambda r: r["pushed_at"], reverse=True)
+
+        out = []
+        for repo in repos:
+            if len(out) >= limit:
+                break
+            try:
+                payload = self._request(
+                    f"{API}/repos/{repo['full_name']}/commits?per_page={per_repo}")
+            except GitHubError as exc:
+                print(f"warning: commits unavailable for {repo['name']}: {exc}")
+                continue
+            for item in payload if isinstance(payload, list) else []:
+                message = (item.get("commit", {}).get("message") or "").splitlines()
+                if message:
+                    out.append((repo["name"], message[0].strip()))
+        return out[:limit]
+
     def graphql(self, query, variables):
         if not self.token:
             return None
