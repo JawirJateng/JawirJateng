@@ -114,6 +114,17 @@ there.
 
 Missing values render `â€”`; no placeholder number is ever invented.
 
+## Image cache
+
+Every generated PNG in the README is referenced with `?v=<content hash>`.
+GitHub's image proxy stores generated images for a long time, so without the query
+string a rebuilt card kept showing its old picture even after the file changed. The
+hash covers the file's bytes (one hash for the five sections, one per card), so it
+changes exactly when the picture changes.
+
+Cards still need a rebuild to appear: a push in a project repository dispatches one,
+the daily run catches anything else.
+
 ## Visual QA and known deviations
 
 `generated/preview.png` is compared with
