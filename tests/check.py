@@ -90,6 +90,21 @@ def check_fixture_build():
         assert "https://github.com/" in readme
 
 
+def check_about_copy():
+    """The About line is built from the real bio, never from invented copy."""
+    cfg = build.load_config()
+    user = {"bio": "NNN", "name": "Yudhistira."}
+    repos = [{"name": "JawirJateng", "fork": False, "pushed_at": "2026-11-30T10:00:00Z"},
+             {"name": "Wallpaper-Pixel", "fork": False, "pushed_at": "2026-11-29T10:00:00Z"},
+             {"name": "Older", "fork": False, "pushed_at": "2026-01-01T10:00:00Z"}]
+    assert build.latest_repo(repos, cfg["username"]) == "Wallpaper-Pixel"
+    assert build.latest_repo([], cfg["username"]) is None
+    lines = build.tagline_lines(cfg, user, repos)
+    assert lines == ["NNN. Working on Wallpaper-Pixel right now."], lines
+    assert build.tagline_lines({**cfg, "about": {"tagline": "", "line2": ""}},
+                               {"bio": ""}, []) == []
+
+
 CHECKS = [value for name, value in sorted(globals().items()) if name.startswith("check_")]
 
 

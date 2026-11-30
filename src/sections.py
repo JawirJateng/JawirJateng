@@ -77,13 +77,14 @@ def draw_about(page, about, counts):
                     a["heading_block"], tokens.ACCENT, tracking=2)
 
     font_key, size = tokens.TYPE["about_name"]
-    draw.put_text(page, about["name"], a["text_x"], base + 81, font_key, size, tokens.TEXT)
+    draw.put_text(page, about["name"], a["text_x"], base + 81, font_key, size,
+                  tokens.TEXT, tracking=-0.59)
 
     font_key, size = tokens.TYPE["about_tagline"]
     for index, line in enumerate(about["tagline_lines"][:a["tagline_lines"]]):
         draw.put_text(page, line, a["text_x"],
                        base + 128 + index * a["tagline_line_gap"],
-                       font_key, size, tokens.TEXT)
+                       font_key, size, tokens.TEXT_SOFT)
 
     font_key, size = tokens.TYPE["about_meta"]
     meta = (f"{counts['followers']} followers  \u00b7  {counts['repos']} repositories  "

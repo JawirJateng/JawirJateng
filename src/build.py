@@ -116,13 +116,45 @@ def pick_projects(repos, cfg):
     return projects
 
 
-def tagline_lines(cfg, user):
-    raw = (cfg["about"].get("tagline") or user.get("bio") or "").strip()
+def tagline_lines(cfg, user, repos):
+    """About copy, mirroring what About.svg shows for this account.
+
+    The reference line is the account's own bio followed by the project it is
+    currently working on: "<bio>. Working on <repo> right now." Neither half is
+    invented — the bio comes from the profile API and the repository is the most
+    recently pushed project. `about.line2` overrides the whole line, and a
+    non-empty `about.tagline` replaces the bio.
+    """
     second = (cfg["about"].get("line2") or "").strip()
     if second:
-        return [raw, second]
-    return text.wrap(raw, tokens.FONT_SANS, 17,
-                     layout.PAGE_W - layout.ABOUT["text_x"] - 200, 2) or [""]
+        return [(cfg["about"].get("tagline") or user.get("bio") or "").strip(), second]
+
+    bio = (cfg["about"].get("tagline") or user.get("bio") or "").strip().rstrip(".")
+    latest = latest_repo(repos, cfg["username"])
+    if latest and bio:
+        line = f"{bio}. Working on {latest} right now."
+    elif latest:
+        line = f"Working on {latest} right now."
+    else:
+        line = f"{bio}." if bio else ""
+    return text.wrap(line, tokens.FONT_SANS, 17,
+                     layout.PAGE_W - layout.ABOUT["text_x"] - 200, 2) if line else []
+
+
+def latest_repo(repos, username=None):
+    """Most recently pushed project repository name, or None.
+
+    The profile repository itself (one named after the account) is skipped: it
+    is rewritten by every workflow run, so it is never the project being worked
+    on.
+    """
+    skip = (username or "").lower()
+    candidates = [r for r in repos
+                  if not r.get("fork") and r.get("pushed_at")
+                  and (r.get("name") or "").lower() != skip]
+    if not candidates:
+        return None
+    return max(candidates, key=lambda r: r["pushed_at"])["name"]
 
 
 def build(token=None, snapshot=None):
@@ -141,7 +173,7 @@ def build(token=None, snapshot=None):
 
     profile = {
         "about": {"name": cfg["about"].get("name") or user.get("name") or account,
-                  "tagline_lines": tagline_lines(cfg, user)},
+                  "tagline_lines": tagline_lines(cfg, user, repos)},
         "counts": {"followers": user.get("followers", 0),
                    "repos": user.get("public_repos", 0),
                    "stars": stars},

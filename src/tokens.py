@@ -6,6 +6,7 @@ CARD_STROKE = (38, 44, 54)    # card border       #262c36
 CARD_STROKE_W = 1.6
 
 TEXT = (240, 246, 252)        # #f0f6fc
+TEXT_SOFT = (210, 216, 222)   # #f0f6fc at 86% over the card fill (About tagline)
 TEXT_MUTED = (145, 152, 161)  # #9198a1
 ACCENT = (63, 185, 80)        # #3fb950
 RULE = (48, 54, 61)           # #30363d
@@ -27,8 +28,8 @@ FONT_MONO = "assets/fonts/JetBrainsMono-Regular.ttf"
 
 # Type sizes, fitted to the reference ink boxes at 880px.
 TYPE = {
-    "about_name": (FONT_XBOLD, 28),
-    "about_tagline": (FONT_SANS, 17),
+    "about_name": (FONT_XBOLD, 29.5),
+    "about_tagline": (FONT_SANS, 17.5),
     "about_meta": (FONT_SANS, 12),
     "card_title": (FONT_PIXEL_BOLD, 19.5),
     "card_desc": (FONT_SANS, 12.5),

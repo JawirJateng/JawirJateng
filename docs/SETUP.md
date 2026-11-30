@@ -69,7 +69,8 @@ there.
 | --- | --- |
 | `username` | account rendered and fetched |
 | `about.name` | display name; falls back to the GitHub profile name |
-| `about.tagline`, `about.line2` | About copy, wrapped to the reference's two lines |
+| `about.tagline` | overrides the GitHub bio; leave empty to use the bio as-is |
+| `about.line2` | second About line; when set it replaces the generated sentence entirely |
 | `projects.featured` | repository names pinned to the four cards |
 | `projects.max` | card count; the layout has fixed slots for four |
 | `projects.include_forks` | allow forks in the fallback ordering |
@@ -81,6 +82,8 @@ there.
 
 | figure | source | notes |
 | --- | --- | --- |
+| About name | `GET /users/{login}` `name`, unless `about.name` is set | |
+| About line | `GET /users/{login}` `bio` + the most recently pushed project | renders `<bio>. Working on <repo> right now.`, the sentence About.svg shows |
 | About counts | `GET /users/{login}` and repo star sum (forks excluded) | |
 | COMMITS | GraphQL `totalCommitContributions` with a token, else `GET /search/commits` filtered to the same window | commits authored in the last 12 months, default branches only |
 | PULL REQUESTS | `GET /search/issues?q=author:â€¦+type:pr` | all pull requests authored by the account |
@@ -103,8 +106,8 @@ build. Current pixel difference, threshold 24/255:
 | stats | 0.12% |
 | activity | 1.90% |
 | projects heading | 2.02% |
-| about | 3.85% |
-| whole page | 3.66% |
+| about | 3.37% |
+| whole page | 3.59% |
 
 Documented limitations, none of them silent redesigns:
 
@@ -113,6 +116,9 @@ Documented limitations, none of them silent redesigns:
   Mono are bundled and fitted to the measured ink boxes; Pixel Operator supplies
   the card titles, and the pixel headings are drawn from glyph cells lifted from
   the references.
+- `About.svg` declares its meta line as monospace at 13px, but the rendered
+  reference measures 221px of ink, which is the Inter 12 width. The generator
+  follows the rendered reference and keeps Inter 12 there.
 - Reference project thumbnails are raster artwork that is not part of repository
   metadata. Each card uses a deterministic language-coloured pixel badge instead,
   so the card geometry matches but the artwork does not.
