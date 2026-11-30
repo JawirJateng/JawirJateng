@@ -29,6 +29,8 @@ the commit search API, and the README comment records which source was used.
 
 - daily at `21:10 UTC` (04:10 Asia/Jakarta)
 - `workflow_dispatch` for a manual run
+- `repository_dispatch` type `profile-update`, sent by the project repositories,
+  so a push in a project refreshes the header monitor within minutes
 - rebuilds on push to `src/`, `assets/`, `config.json`, `tools/`, the workflow
 - build job is read-only; a second job commits and pushes only when
   `README.md` or `generated/` actually changed
@@ -43,6 +45,23 @@ data and the push.
 The repository must be named exactly `JawirJateng` (the account name) for GitHub
 to render its `README.md` on the profile page. A repository with any other name
 works as a normal repository but is not shown on the profile.
+
+## Push-triggered refresh
+
+A push to a project repository cannot start a workflow in this repository by
+itself. Each project repository gets a small workflow instead:
+
+1. Copy `docs/notify-profile.yml` to `.github/workflows/notify-profile.yml` in that
+   project repository.
+2. Add the Actions secret `PROFILE_DISPATCH_TOKEN` there: a personal access token
+   with `repo` scope, owned by the profile account.
+3. Push. The workflow POSTs `repository_dispatch` type `profile-update` to
+   `JawirJateng/JawirJateng`, and this repository rebuilds.
+
+`tools/setup_notify.py` does steps 1 and 2 for a list of repositories (`python
+tools/setup_notify.py JawirJateng/Repo ...`); it reads the stored git credential and
+never writes a token to disk. The header monitor then shows the pushed commit
+subjects on the next run.
 
 ## First push
 
