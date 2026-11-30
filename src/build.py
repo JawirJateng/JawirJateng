@@ -177,7 +177,8 @@ def build(token=None, snapshot=None):
 
     profile = {
         "about": {"name": cfg["about"].get("name") or user.get("name") or account,
-                  "tagline_lines": tagline_lines(cfg, user, repos)},
+                  "tagline_lines": tagline_lines(cfg, user, repos),
+                  "techs": cfg["about"].get("techs") or []},
         "counts": {"followers": user.get("followers", 0),
                    "repos": user.get("public_repos", 0),
                    "stars": stars},

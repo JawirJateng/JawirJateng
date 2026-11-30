@@ -33,6 +33,10 @@ def card(img, x, y, w, h, radius, stroke_w=tokens.CARD_STROKE_W):
                         (x, y))
 
 
+def panel(img, x, y, w, h, radius, fill, stroke, stroke_w=1.0):
+    img.alpha_composite(_rounded((w, h), radius, fill, stroke, stroke_w), (x, y))
+
+
 def pixel_text(img, value, x, top, block, fill, tracking=None):
     d = ImageDraw.Draw(img)
 
@@ -96,3 +100,23 @@ def logo(path, height):
     im = im.crop(im.split()[3].getbbox())
     width = max(1, round(im.width * height / im.height))
     return im.resize((width, height), Image.LANCZOS)
+
+
+def _chamfer_mask(w, h, r):
+    """Crisp stepped corner mask: a single-pixel staircase, never a smooth arc."""
+    mask = Image.new("L", (w, h), 0)
+    d = ImageDraw.Draw(mask)
+    for k in range(max(0, r)):
+        d.rectangle((k, r - k, w - 1 - k, h - 1 - (r - k)), fill=255)
+    if not r:
+        d.rectangle((0, 0, w - 1, h - 1), fill=255)
+    return mask
+
+
+def badge(w, h, radius, fill, stroke):
+    """Pixel badge: stepped rectangular outline plus flat interior, no AA."""
+    im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    im.paste(stroke + (255,), (0, 0, w, h), _chamfer_mask(w, h, radius))
+    im.paste(fill + (255,), (1, 1, w - 1, h - 1),
+             _chamfer_mask(w - 2, h - 2, max(0, radius - 1)))
+    return im

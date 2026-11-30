@@ -60,6 +60,7 @@ ICONS = {
     "vim": "vim",
     "unity": "unity",
     "blender": "blender",
+    "nextjs": "nextjs/nextjs-original",
 }
 
 ok, fail = [], []

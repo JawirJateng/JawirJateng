@@ -34,6 +34,25 @@ ABOUT = {
     "avatar": {"x": 726, "y": 59, "frame": 124, "art_x": 732, "art_y": 65, "art": 120},
 }
 
+# ---- About technology badges -----------------------------------------------
+# Measured off the supplied badge crop (badges 6, 32px tall in the reference):
+# 4px stepped corner, ~1.2px brand border, 7px pixel cap label, icon then label.
+# The row lives in the free strip under the meta line, so the 230px About card
+# geometry from references/About.svg is untouched.
+BADGES = {
+    "x": 36,
+    "y": 198,
+    "height": 26,
+    "radius": 3,
+    "pad": 3,          # left inset: the icon sits nearly flush with the border
+    "tail": 9,         # right inset after the label
+    "icon": 24,
+    "gap": 4,
+    "spacing": 7,
+    "block": 1,
+    "right": 36,
+}
+
 # ---- Stats (card-relative) -------------------------------------------------
 STATS_H = 84
 STATS = {

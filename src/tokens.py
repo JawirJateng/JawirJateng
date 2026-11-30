@@ -11,6 +11,11 @@ TEXT_MUTED = (145, 152, 161)  # #9198a1
 ACCENT = (63, 185, 80)        # #3fb950
 RULE = (48, 54, 61)           # #30363d
 
+# About technology badges: fill sampled from the supplied badge crop, brand
+# colour on the border, near-white pixel label.
+BADGE_FILL = (13, 20, 29)     # #0d141d
+BADGE_TEXT = (223, 229, 235)
+
 # Monitor feed inside the derived header: the reference screen is #04142c.
 MONITOR_BG = (4, 20, 44)
 MONITOR_HEAD = (201, 209, 217)   # #c9d1d9, the shell prompt line

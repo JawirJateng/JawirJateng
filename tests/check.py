@@ -126,6 +126,22 @@ def check_about_copy():
                                {"bio": ""}, []) == []
 
 
+def check_badges():
+    """Badge row: config-driven, inside the About card, and icon-mapped."""
+    cfg = build.load_config()
+    techs = cfg["about"].get("techs")
+    assert techs, techs
+    b = layout.BADGES
+    assert b["y"] + b["height"] <= layout.ABOUT_H, (b["y"], b["height"])
+    for label in techs:
+        key = sections.BADGE_ICONS.get(label.strip().lower())
+        assert key, label
+        assert (ROOT / "assets" / "icons" / f"{key}.png").exists(), key
+    assert sections.BADGE_ICONS.get("qgis") is None  # unmapped -> text-only fallback
+    assert sections.badge_icon("COBOL") is None
+    assert sections.badge_icon("JavaScript").name == "javascript.png"
+
+
 CHECKS = [value for name, value in sorted(globals().items()) if name.startswith("check_")]
 
 

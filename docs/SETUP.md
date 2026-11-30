@@ -93,6 +93,7 @@ there.
 | `about.name` | display name; falls back to the GitHub profile name |
 | `about.tagline` | overrides the GitHub bio; leave empty to use the bio as-is |
 | `about.line2` | second About line; when set it replaces the generated sentence entirely |
+| `about.techs` | technology badges drawn in About; labels are matched to bundled icons, unmapped ones render text-only |
 | `projects.featured` | repository names pinned to the four cards |
 | `projects.max` | card count; the layout has fixed slots for four |
 | `projects.include_forks` | allow forks in the fallback ordering |
@@ -137,12 +138,16 @@ build. Current pixel difference, threshold 24/255:
 
 | section | difference |
 | --- | --- |
-| header | 0.81% |
-| stats | 0.12% |
-| activity | 1.90% |
-| projects heading | 2.02% |
-| about | 3.37% |
-| whole page | 3.82% |
+| header | 0.80% |
+| stats | 0.47% |
+| activity | 2.70% |
+| projects heading | 3.06% |
+| about | 4.99% |
+| whole page | 5.10% |
+
+About is the highest because the addendum asks for a badge row the original
+`About.svg` does not contain; the card geometry, text positions and avatar are
+unchanged.
 
 The header difference is the terminal feed the owner asked for: the reference
 header has a blank monitor, the generated one shows recent commit subjects inside
@@ -161,6 +166,11 @@ Documented limitations, none of them silent redesigns:
 - Reference project thumbnails are raster artwork that is not part of repository
   metadata. Each card uses a deterministic language-coloured pixel badge instead,
   so the card geometry matches but the artwork does not.
+- The About badge row is an addendum the original `About.svg` does not have. It
+  is drawn in the strip under the meta line and clips at the card edge, so the
+  reference layout above it is untouched. Icons come from Devicon and are
+  rasterised once into `assets/icons/`; a label without an icon renders
+  text-only instead of inventing a logo.
 - Card descriptions come from live repository metadata, so their text differs from
   the reference copy even when wrapping and clipping behave the same.
 - The reference places the second project row about 5px higher than the first.

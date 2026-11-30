@@ -3,7 +3,8 @@
   "about": {
     "name": "Yudhistira.",
     "tagline": "",
-    "line2": ""
+    "line2": "",
+    "techs": ["JavaScript", "PHP", "Laravel", "React", "Next.js", "Python"]
   },
   "projects": {
     "featured": [
