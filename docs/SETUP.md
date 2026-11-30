@@ -27,8 +27,10 @@ the commit search API, and the README comment records which source was used.
 
 `.github/workflows/update-profile.yml`
 
-- every 5 minutes, the shortest interval GitHub Actions allows (a run may start
-  late when the runner pool is busy)
+- every 30 minutes at `:07` and `:37`, off the top of the hour. This is the
+  shortest interval this repository actually receives: a temporary probe with
+  `*/5` was never started in 90 minutes and the `*/15` cron produced nothing
+  in five hours, while the repository's old 2-hour cron did fire.
 - `workflow_dispatch` for a manual run
 - `repository_dispatch` type `profile-update`, sent by the project repositories,
   so a push in a project refreshes the header monitor within minutes
@@ -124,7 +126,7 @@ hash covers the file's bytes (one hash for the five sections, one per card), so 
 changes exactly when the picture changes.
 
 Cards still need a rebuild to appear: a push in a project repository dispatches one,
-the 5-minute scheduled run catches description and metadata edits (GitHub sends no
+the 30-minute scheduled run catches description and metadata edits (GitHub sends no
 event for those), and `Run workflow` forces it immediately.
 
 ## Visual QA and known deviations

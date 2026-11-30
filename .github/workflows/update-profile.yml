@@ -2,11 +2,13 @@
 
 on:
   schedule:
-    # Every 5 minutes, the shortest interval GitHub Actions allows, offset to :03
-    # so the run never lands on the top of the hour where scheduled runs are
-    # delayed or dropped under load. Repo description, star and language edits
-    # send no event that can trigger Actions, so polling is the only way.
-    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
+    # Every 30 minutes, offset off the top of the hour. GitHub delivers short
+    # intervals (5 and 15 minutes) unreliably: a probe workflow with `*/5` was
+    # never started in 90 minutes, and `*/15` produced nothing in 5 hours, while
+    # the repository's old 2-hour cron did fire. 30 minutes is what GitHub honours
+    # in practice. Repository description, star and language edits send no event
+    # that can trigger Actions, so polling is still the only way to catch them.
+    - cron: "7,37 * * * *"
   workflow_dispatch:
   # Sent by project repositories through docs/notify-profile.yml, so a push in a
   # project shows up on the header monitor within minutes.
