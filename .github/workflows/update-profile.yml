@@ -2,10 +2,11 @@
 
 on:
   schedule:
-    # Every 15 minutes. Repository description/metadata edits send no push event
-    # and no dispatch, so polling is the only way to pick them up. Public
-    # repositories do not pay for Actions minutes.
-    - cron: "*/15 * * * *"
+    # Every 5 minutes: the shortest interval GitHub Actions allows. Repo
+    # description, star count and language edits send no event that can trigger
+    # Actions, so polling is the only way to catch them. GitHub may start a
+    # scheduled run late under load.
+    - cron: "*/5 * * * *"
   workflow_dispatch:
   # Sent by project repositories through docs/notify-profile.yml, so a push in a
   # project shows up on the header monitor within minutes.
@@ -89,4 +90,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md generated
           git commit -m "chore: refresh profile from GitHub data"
-          git push
+          # The profile repo is also pushed by other runs, so replay the commit on
+          # top of whatever landed meanwhile instead of failing.
+          for attempt in 1 2 3; do
+            if git push; then exit 0; fi
+            git pull --rebase --autostash origin "$(git rev-parse --abbrev-ref HEAD)"
+          done
+          exit 1
