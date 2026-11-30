@@ -1,0 +1,30 @@
+name: Notify profile
+
+# Copy this file into each project repository you want reflected on the profile
+# monitor, at .github/workflows/notify-profile.yml
+#
+# Required repository setting in that project repository:
+#   Actions secret PROFILE_DISPATCH_TOKEN = a PAT with `repo` scope
+
+on:
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send repository_dispatch to the profile repository
+        env:
+          TOKEN: ${{ secrets.PROFILE_DISPATCH_TOKEN }}
+          PROFILE_REPO: JawirJateng/JawirJateng
+        run: |
+          curl -sS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "User-Agent: profile-dispatch" \
+            "https://api.github.com/repos/$PROFILE_REPO/dispatches" \
+            -d '{"event_type":"profile-update"}'

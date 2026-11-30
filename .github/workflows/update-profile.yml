@@ -5,6 +5,10 @@ on:
     # Daily at 21:10 UTC (04:10 Asia/Jakarta).
     - cron: "10 21 * * *"
   workflow_dispatch:
+  # Sent by project repositories through docs/notify-profile.yml, so a push in a
+  # project shows up on the header monitor within minutes.
+  repository_dispatch:
+    types: [profile-update]
   push:
     branches: [main]
     paths:
