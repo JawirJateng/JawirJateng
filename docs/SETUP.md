@@ -18,6 +18,11 @@ python tools/snapshot.py                 # refresh the fixture
 
 Outputs land in `generated/`; `generated/preview.png` is the full 880x1564 page.
 
+Live runs use whatever the environment provides. In Actions `GITHUB_TOKEN` is set
+by the workflow, so the GraphQL contribution calendar and `totalCommitContributions`
+are used. A local run without a token falls back to the public contribution page and
+the commit search API, and the README comment records which source was used.
+
 ## Automation
 
 `.github/workflows/update-profile.yml`
@@ -29,9 +34,11 @@ Outputs land in `generated/`; `generated/preview.png` is the full 880x1564 page.
   `README.md` or `generated/` actually changed
 - `concurrency: update-profile` with `cancel-in-progress`
 
-Required repository settings: Actions enabled with `Read and write` workflow
-permissions, and the workflow's built-in `GITHUB_TOKEN` passed to the build step
-(already wired in the YAML). No personal access token or secret is needed.
+Required repository settings: Actions must be enabled. Nothing else: the commit
+job already grants itself `permissions: contents: write`, so the repository-wide
+default token permission can stay read-only. No personal access token or secret is
+needed; the workflow's built-in `GITHUB_TOKEN` provides both the REST/GraphQL
+data and the push.
 
 The repository must be named exactly `JawirJateng` (the account name) for GitHub
 to render its `README.md` on the profile page. A repository with any other name
