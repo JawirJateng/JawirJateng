@@ -191,7 +191,7 @@ def draw_about(page, about, counts):
     font_key, size = tokens.TYPE["about_meta"]
     meta = (f"{counts['followers']} followers  \u00b7  {counts['repos']} repositories  "
             f"\u00b7  \u2605 {counts['stars']} stars")
-    draw.put_text(page, meta, a["text_x"], base + 180, font_key, size, tokens.TEXT_MUTED)
+    draw.put_text(page, meta, a["text_x"], base + 210, font_key, size, tokens.TEXT_MUTED)
 
     draw_badges(page, about.get("techs") or [], base)
 

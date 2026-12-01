@@ -41,15 +41,15 @@ ABOUT = {
 # geometry from references/About.svg is untouched.
 BADGES = {
     "x": 36,
-    "y": 148,          # between the tagline and the meta line
-    "height": 14,
-    "row_gap": 2,
-    "radius": 2,
-    "pad": 2,
-    "tail": 8,
-    "icon": 11,
-    "gap": 5,
-    "spacing": 7,
+    "y": 146,          # double badge row, between the tagline and the meta line
+    "height": 22,
+    "row_gap": 4,
+    "radius": 3,
+    "pad": 4,
+    "tail": 9,
+    "icon": 18,
+    "gap": 6,
+    "spacing": 6,
     "block": 1,
     "limit_x": 700,    # stay clear of the avatar frame at x=726
 }

@@ -142,8 +142,8 @@ build. Current pixel difference, threshold 24/255:
 | stats | 0.47% |
 | activity | 2.70% |
 | projects heading | 3.06% |
-| about | 5.22% |
-| whole page | 5.14% |
+| about | 6.10% |
+| whole page | 5.26% |
 
 About is the highest because the addendum asks for a badge row the original
 `About.svg` does not contain; the card geometry, text positions and avatar are
@@ -167,9 +167,10 @@ Documented limitations, none of them silent redesigns:
   metadata. Each card uses a deterministic language-coloured pixel badge instead,
   so the card geometry matches but the artwork does not.
 - The About badge row is an addendum the original `About.svg` does not have. It
-  is drawn in the strip under the meta line and clips at the card edge, so the
-  reference layout above it is untouched. Icons come from Devicon and are
-  rasterised once into `assets/icons/`; a label without an icon renders
+  is drawn between the tagline and the meta line, wrapping onto a second row when
+  the list is long, so the name, tagline and avatar positions are unchanged. The
+  meta line moves down to clear it. Icons come from Devicon and Simple Icons, are
+  rasterised once into `assets/icons/`, and a label without an icon renders
   text-only instead of inventing a logo.
 - Card descriptions come from live repository metadata, so their text differs from
   the reference copy even when wrapping and clipping behave the same.
