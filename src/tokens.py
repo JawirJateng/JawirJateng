@@ -44,6 +44,7 @@ TYPE = {
     "card_title": (FONT_PIXEL_BOLD, 19.5),
     "card_desc": (FONT_SANS, 12.5),
     "card_lang": (FONT_SANS, 10),
+    "badge_label": (FONT_SANS, 10),
     "activity_label": (FONT_MONO, 11),
     "activity_value": (FONT_XBOLD, 22),
 }

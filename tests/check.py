@@ -150,6 +150,9 @@ def check_badges():
     assert box[3] <= layout.ABOUT_H, box
     assert box[2] <= layout.ABOUT["avatar"]["x"], box
 
+    # Badge labels use the same font family as the rest of the card text.
+    assert tokens.TYPE["badge_label"][0] == tokens.FONT_SANS
+
 
 CHECKS = [value for name, value in sorted(globals().items()) if name.startswith("check_")]
 

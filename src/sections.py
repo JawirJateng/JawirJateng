@@ -143,7 +143,9 @@ def draw_badges(page, techs, base=0):
         cap = label.strip().upper()
         if not cap:
             continue
-        label_w = pixelfont.width(cap, b["block"], tracking=b["block"])
+        font_key, size = tokens.TYPE["badge_label"]
+        piece = text.ink(cap, font_key, size, tokens.BADGE_TEXT, tracking=size * 0.06)
+        label_w = piece.width if piece else 0
         icon_path = badge_icon(label)
         icon_h = min(b["icon"], b["height"] - 2 * b["pad"])
         icon = None
@@ -163,9 +165,9 @@ def draw_badges(page, techs, base=0):
         if icon:
             page.alpha_composite(icon.resize((icon_w, icon_h), Image.LANCZOS),
                                  (x + b["pad"], top + (b["height"] - icon_h) // 2))
-        draw.pixel_text(page, cap, x + b["pad"] + lead,
-                        top + (b["height"] - pixelfont.height(b["block"])) // 2,
-                        b["block"], tokens.BADGE_TEXT, tracking=b["block"])
+        if piece:
+            page.alpha_composite(piece, (x + b["pad"] + lead,
+                                         top + (b["height"] - piece.height) // 2))
         x += width + b["spacing"]
 
 
