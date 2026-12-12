@@ -32,7 +32,7 @@
 </p>
 
 <!-- Source: GitHub REST + GraphQL APIs. Contribution calendar: 26 weeks
-     ending 2026-12-11; day keys are the dates GitHub reports for the account
+     ending 2026-12-12; day keys are the dates GitHub reports for the account
      timezone (Asia/Jakarta). Calendar source: graphql: contributionsCollection.contributionCalendar. COMMITS: graphql: totalCommitContributions (last 12 months).
      Values refresh from the GitHub APIs in the scheduled run and on every
      repository_dispatch, so edits appear without a manual rebuild. -->
